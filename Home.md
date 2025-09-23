@@ -1,6 +1,6 @@
 Welcome to the swpp-2025-project-team-14 wiki!
 
-## Service Name
+## Project Name
 MindLog
 ## Team Name
 A-Hunters

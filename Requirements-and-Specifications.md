@@ -70,6 +70,12 @@ To be specific, we target to users who:
 |Update Profile|As a user who wants a personalized profile, I can upload a profile photo and update a short sentence to reflect my current life goals, so that I can customize my app experience.|__Given__ I am on the "Edit Profile" screen, __When__ I upload a new profile picture and update the "My Goals" text field to a new sentence, __Then__ the new photo and goal sentence are instantly reflected on my profile page.||
 
 # 6. Non-functional Requirements
+|Requirement|Description|
+|-----------|-----------|
+|AI Feature Latency|The total wall time for the AI Image Generation feature (including processing and delivery) must not exceed 10 seconds to prevent user frustration and feature abandonment. By displaying loading spinner or shimmer effect during data retrieval, we can convince users are informed about the ongoing process. |
+|Access Control|The system must be designed so that only the authenticated user can access their private journal content. No administrative or operational personnel should be able to view personal data without the user's explicit consent.|
+|Data Integrity|Robust error handling and transaction mechanisms must be in place to ensure zero data loss or corruption, even if network errors occur during the journal saving process.|
+|Security|The FastAPI JWT-based login must prioritize a multi-layered defense to ensure both security and automated login usability. Implement a dual-token architecture—separating short-lived Access Tokens from Refresh Tokens—and secure them using strong hashing for passwords and rotating secret keys for signing/encryption. All traffic must enforce HTTPS. The system requires rigorous JWT validation, precise token renewal strategies, protection against CSRF attacks, and secure client-side storage to maintain integrity and prevent session compromise.|
 
 # 7. User Interface Requirements
 ## 7.1 Workflow

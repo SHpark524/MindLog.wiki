@@ -6,7 +6,7 @@
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 high-level architecture
-
+![High_Level_Architecture](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/940a231b824f6fe2411d8c4525df94f6004d4233/docs/images/High_Level_Architecture.png?raw=true)
 ### 2.1.2 MVC Diagram
 
 ## 2.2 Class Diagrams and and Data Models

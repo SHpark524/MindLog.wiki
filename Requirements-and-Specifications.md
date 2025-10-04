@@ -79,6 +79,6 @@ To be specific, we target to users who:
 
 # 7. User Interface Requirements
 ## 7.1 Workflow
-![Digital Journaling app (Community)](https://github.com/user-attachments/assets/b187d868-f1d0-4f44-9238-ee23e063e5fe)
+![Digital Journaling app (Community)](https://github.com/user-attachments/assets/3a58deb1-78a3-4e58-aab2-9ca1e1069e82)
 
 ## 7.2 Views

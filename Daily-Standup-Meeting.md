@@ -14,9 +14,9 @@ __비고 :__
 |2025-09-26|R&S document 1차 완성, High-Level Architecture 이미지 깃헙에 업로드, diagram 페이지 생성(drawio)|일기 화면에 주간 작성 체크 요소, 달력 화면, 검색 화면 구현|Figma design assets search (디자인 도구 검색), design document 초안 작성 (notion wireframe page)|로그인, 회원가입, 로그아웃, token refresh 기능 80% 정도 구현 완료|로그인 기능 구현 거의 완료|
 |2025-09-27|노션 mermaid erDiagram 틀 생성|설정(+아이디, 비밀번호 변경) 화면 구현|일기 작성 (카테고리 선택, 제목, 내용 작성, AI 이미지 생성) 페이지 디자인, 나 알아보기 페이지, 통계 페이지 구성|class diagram 일부 제작||
 |2025-09-28| backend user feature PR review|Figma에서 workflow 구성|workflow pdf 구성, 일기 확인 페이지|Authorization 기능 구현 완료||
-|2025-09-30||||||
-|2025-10-01||||||
-|2025-10-02||||||
-|2025-10-03||||||
+|2025-09-30|wireframe 기능 구체화, self-aware 및 감정분석 기능 제시, wiki 업데이트, er Diagram 작업중|wireframe 기능 구체화, self-aware 및 감정분석 기능 제시, wireframe 의견 종합 및 정리|wireframe 기능 구체화, self-aware 및 통계 시각화 기능 제안|wireframe 기능 구체화, self-aware 및 감정분석 기능 제시|안드로이드 로그인／회원가입기능 구현 완료|
+|2025-10-01|er Diagram 제작 및 의견 공유, wireframe 의견 공유|figma 일기 피드, 기간 및 텍스트 검색, 캘린더 선택 화면 구현|RDS/EC2 생성, repo에 EC2_HOST(ec2 도메인), EC2_SSH_KEY(ec2 private key) 등록, feature/ec2-connection branch 생성 후 .github 폴더 내부에 workflow 폴더 및 deploy.yml 코드 초안 작성|안드로이드 디자인 패턴 공부 (MVVM + Clean Architecture), Backend Class Diagram 제작|안드로이드 디자인 패턴 공부|
+|2025-10-02|er diagram 작성|내비게이터 바 수정(통계, 시각화 분리), 일기 작성 화면 구현 (+디자인 의견 반영한 사소한 수정들)|Fast API 공부, feature/backend/auth branch 코드 리뷰|Class Diagram 완성|상기내용 공부 및 안드로이드 코드 수정 시작|
+|2025-10-03|스케줄 업데이트 및 현황 파악, erdiagram 수정|피드 디자인 수정 및 통계 화면 구현|deploy.yml 코드 docker compose 기반으로 수정, build-android.yml (Android 앱 빌드 자동화) 코드 추가|ER Diagram 완성, GPU 서버 기초 설정|수정 중|
 |2025-10-04||||||
 |2025-10-05||||||

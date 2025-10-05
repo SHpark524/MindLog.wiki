@@ -25,7 +25,7 @@ To be specific, we target to users who:
 |------------|:---:|:---:|:---:|
 |Basic Diary & Mood Record|O|O|O|
 |Emotion / Keyword Extraction|X|X|O|
-|In-depth Cause Analysis|X|X|O|
+|Emotion Cause Analysis|X|X|O|
 |Personalized Recommendations|X|X|O|
 |AI-generated Images matching mood|X|X|O|
 

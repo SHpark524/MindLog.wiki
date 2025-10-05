@@ -1,7 +1,7 @@
 # 1. Document Revision History
 | Version | Date | Description |
 | --- | --- | --- |
-| Rev 1.0 | 2025-09-23 | Initial version |
+| Rev 1.0 | 2025-10-05 | Initial version |
 
 # 2. Project Abstract
 __MindLog__ is a mobile diary application designed to help individuals not only record their daily lives but also gain deeper insights into their emotional well-being through AI-driven analysis.
@@ -82,3 +82,4 @@ To be specific, we target to users who:
 ![Digital Journaling app (Community)](https://github.com/user-attachments/assets/3a58deb1-78a3-4e58-aab2-9ca1e1069e82)
 
 ## 7.2 Views
+TBD

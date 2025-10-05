@@ -154,6 +154,49 @@
 
 # 3. Testing Plan
 ## 3.1 Unit Testing & Integration Testing
-TBD
+### 3.1.1 Frameworks and Tools
+__Backend__
+|Framework / Tool|Purpose|
+|---|---|
+|Pytest|Primary test runner for Unit and Integration Tests.|
+|`fastapi.testclient.TestClient`|For sending HTTP requests to FastAPI endpoints (Integration/API Tests).|
+|`pytest-mock`|Mocking external dependencies (Databases, external APIs) in Unit Tests.|
+|`coverage.py`|Measuring and reporting code coverage.|
+
+__Frontend__
+|Framework / Tool|Purpose|
+|---|---|
+|JUnit 5|Local Unit Testing (ViewModel, Model/Repository).|
+|Mockito|Dependency Mocking in Local Unit Tests.|
+|Espresso|UI and Interaction Testing (View layer, Integration Tests).|
+|AndroidX Test Libraries|Instrumentation testing on device/emulator.|
+
+### 3.1.2 Code Coverage Goals
+__Overall Target: Minimum 80% Line Coverage__
+
+The primary goal is to ensure a high quality of core logic while pragmatically managing the effort for UI-heavy code.
+
+__Backend__
+|Component|Test Type Focus|Target Coverage|Key Focus Areas|
+|---|---|---|---|
+|Service/Business Logic|Unit Testing|90%+|Core business rules, complex decision making, edge cases, and exception handling.|
+|Routers/Endpoints|Integration/API Testing|85%+|HTTP request/response validation, status codes, input validation (Pydantic), and dependency injection.|
+|Data Access Layer (DAL)|Unit Testing|85%+|CRUD operation logic, data mapping, correct function calls to DB libraries (DB calls should be mocked).|
+|Pydantic Models|Unit Testing|100%|Schema definition accuracy, data integrity checks.|
+
+__Frontend__
+|MVVM Component|Test Type Focus|Target Coverage|Key Focus Areas|
+|---|---|---|---|
+|Model (Repository/Data)|Local Unit Testing|90%+|Data fetching, caching logic, data mapping/transformation, and error propagation.|
+|ViewModel (VM)|Local Unit Testing|90%+|Crucial Business Logic, State management (LiveData/StateFlow), processing data from the Repository, command handling.|
+|View (Activity/Fragment)|Instrumentation/UI Testing (Espresso)|70%+|User interaction flows, navigation, verifying UI elements correctly display ViewModel state changes, and handling Android lifecycle/framework calls.|
+
+The MVVM pattern naturally isolates testable logic, allowing for distinct targets for each layer.
+
+
 ## 3.2 Acceptance Testing
-TBD
+* __Given__ I am on the registration screen, __When__ I enter a valid email and a password and submit the form, __Then__ I should be registered, logged in, and directed to the app's main feature screen.
+* __Given__ I am on the "Create New Journal" screen, __When__ I select at least one emotion, write text for the daily event, and complete the gratitude field (optional), __Then__ the entry is saved successfully with all three data points associated with today's date.
+* __Given__ I am on the dashboard, __When__ I tap the "View Emotion Trend" button, __Then__ a line or bar graph is displayed showing the frequency or intensity of my top 5 emotions over the default period (e.g., 30 days).
+* __Given__ a new set of self-awareness questions is available, __When__ I open the dedicated "Self-Awareness" section and submit my answers, __Then__ the responses are saved and used to update my internal personality profile model.
+* __Given__ I access the "Profile/Statistics" page, __When__ the page loads, __Then__ the following metrics are accurately displayed: Join Date, Total Number of Entries, Last Written Date, and the current Consecutive Writing Streak (e.g., 15 days).

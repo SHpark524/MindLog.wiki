@@ -18,5 +18,5 @@ __비고 :__
 |2025-10-01|er Diagram 제작 및 의견 공유, wireframe 의견 공유|figma 일기 피드, 기간 및 텍스트 검색, 캘린더 선택 화면 구현|RDS/EC2 생성, repo에 EC2_HOST(ec2 도메인), EC2_SSH_KEY(ec2 private key) 등록, feature/ec2-connection branch 생성 후 .github 폴더 내부에 workflow 폴더 및 deploy.yml 코드 초안 작성|안드로이드 디자인 패턴 공부 (MVVM + Clean Architecture), Backend Class Diagram 제작|안드로이드 디자인 패턴 공부|
 |2025-10-02|er diagram 작성|내비게이터 바 수정(통계, 시각화 분리), 일기 작성 화면 구현 (+디자인 의견 반영한 사소한 수정들)|Fast API 공부, feature/backend/auth branch 코드 리뷰|Class Diagram 완성|상기내용 공부 및 안드로이드 코드 수정 시작|
 |2025-10-03|스케줄 업데이트 및 현황 파악, erdiagram 수정|피드 디자인 수정 및 통계 화면 구현|deploy.yml 코드 docker compose 기반으로 수정, build-android.yml (Android 앱 빌드 자동화) 코드 추가|ER Diagram 완성, GPU 서버 기초 설정|수정 중|
-|2025-10-04||||||
-|2025-10-05||||||
+|2025-10-04|erdiagram 수정 완료, design document 1차버전 완료, daily meeting wiki 업데이트| figma design, workflow 구현 완료 (github wiki에 사진 추가)|EC2 초기 설정, CI/CD workflow 구성 및 테스트 완료|전체적인 Diagram 구조 수정, GPU 서버 설정 완료 및 이미지 생성 테스트 완료||
+|2025-10-05|design, reqandspec document iter 1 최종제출, ec2 setup pr, testing plan (design document) 작성|iteration 2 대비 기존 작업 확인 및 android 공부|EC2 설정 완료, RDS 연결, 프론트엔드 CI/CD 오류 수정, feature/ec2-connect 테스트 (merge 완료)|EC2 Connection 관련 오류 수정, Iteration-1-demo 브랜치 구성 및 README 작성|mvvm 디자인 패턴 적용 완료|

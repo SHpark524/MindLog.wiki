@@ -20,3 +20,20 @@ __비고 :__
 |2025-10-03|스케줄 업데이트 및 현황 파악, erdiagram 수정|피드 디자인 수정 및 통계 화면 구현|deploy.yml 코드 docker compose 기반으로 수정, build-android.yml (Android 앱 빌드 자동화) 코드 추가|ER Diagram 완성, GPU 서버 기초 설정|수정 중|
 |2025-10-04|erdiagram 수정 완료, design document 1차버전 완료, daily meeting wiki 업데이트| figma design, workflow 구현 완료 (github wiki에 사진 추가)|EC2 초기 설정, CI/CD workflow 구성 및 테스트 완료|전체적인 Diagram 구조 수정, GPU 서버 설정 완료 및 이미지 생성 테스트 완료||
 |2025-10-05|design, reqandspec document iter 1 최종제출, ec2 setup pr, testing plan (design document) 작성|iteration 2 대비 기존 작업 확인 및 android 공부|EC2 설정 완료, RDS 연결, 프론트엔드 CI/CD 오류 수정, feature/ec2-connect 테스트 (merge 완료)|EC2 Connection 관련 오류 수정, Iteration-1-demo 브랜치 구성 및 README 작성|mvvm 디자인 패턴 적용 완료|
+
+# Iteration 1
+__기간 :__
+2025-10-06 ~ 2025-10-19 (22:00)
+
+__비고 :__ 
+||신지원|박선홍|이태현|김우성|최정주|
+|-----|----|----|----|----|----|
+|2025-10-07|fastapi CI workflow setup 조사, gpu server 파악|일기 메인 화면 xml 작업 중|Langchain 복습, ERD 확인, 가상 인물 일기 데이터 생성, 요약 및 질문 생성 프롬프트 작업중|AWS 서버에서 GPU 서버 리버스 프록시 설정|자동로그인 기능 구현 완료|
+|2025-10-08||||||
+|2025-10-08||||||
+|2025-10-08||||||
+|2025-10-08||||||
+|2025-10-08||||||
+|2025-10-08||||||
+|2025-10-08||||||
+|2025-10-08||||||

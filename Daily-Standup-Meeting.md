@@ -21,7 +21,7 @@ __비고 :__
 |2025-10-04|erdiagram 수정 완료, design document 1차버전 완료, daily meeting wiki 업데이트| figma design, workflow 구현 완료 (github wiki에 사진 추가)|EC2 초기 설정, CI/CD workflow 구성 및 테스트 완료|전체적인 Diagram 구조 수정, GPU 서버 설정 완료 및 이미지 생성 테스트 완료||
 |2025-10-05|design, reqandspec document iter 1 최종제출, ec2 setup pr, testing plan (design document) 작성|iteration 2 대비 기존 작업 확인 및 android 공부|EC2 설정 완료, RDS 연결, 프론트엔드 CI/CD 오류 수정, feature/ec2-connect 테스트 (merge 완료)|EC2 Connection 관련 오류 수정, Iteration-1-demo 브랜치 구성 및 README 작성|mvvm 디자인 패턴 적용 완료|
 
-# Iteration 1
+# Iteration 2
 __기간 :__
 2025-10-06 ~ 2025-10-19 (22:00)
 

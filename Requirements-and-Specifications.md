@@ -84,10 +84,18 @@ To be specific, we target to users who:
 ## 7.2 Views
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/LoginSignup.png" height="500"><br>
 ### 7.2.1 Login
+* User can log in with login id and password
+* If the user previously login with certain period, automatically login and skip this screen.
 ### 7.2.2 Signup
-<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Journals.png" height="500"><br>
+* User can sign up new account with username, login id, password.
+* After the user complete sign up, the user will log in automatically.
+<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Journals.png"><br>
 ### 7.2.3 Journals
+* User can see list of journal entries by the order of the recently created.
+* If user want details of each journal entry, just click journal entry and application show detail page.
 ### 7.2.4 Search Journals
+* Use can search specific journals with period or keywords
+* If user click calendar icon and select some period, 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/WriteJournal.png" height="500"><br>
 ### 7.2.4 Write Journal
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/SelfAware.png" height="500"><br>

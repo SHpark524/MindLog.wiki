@@ -96,7 +96,8 @@ To be specific, we target to users who:
 * If user want details of each journal entry, just click journal entry and application show detail page.
 ### 7.2.4 Search Journals
 * Use can search specific journals with period or keywords
-* If user click calendar icon and select some period, 
+* If user click calendar icon and select some period, application only show journals which were wrote in that period.
+* If user type some keywords in the search bar, application only show journals which contain at least one keyword.
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/WriteJournal.png" height="500"><br>
 ### 7.2.4 Write Journal

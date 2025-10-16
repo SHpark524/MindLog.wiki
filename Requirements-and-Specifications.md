@@ -82,4 +82,22 @@ To be specific, we target to users who:
 ![Digital Journaling app (Community)](https://github.com/user-attachments/assets/3a58deb1-78a3-4e58-aab2-9ca1e1069e82)
 
 ## 7.2 Views
-TBD
+<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/LoginSignup.png" height="500"><br>
+### 7.2.1 Login
+### 7.2.2 Signup
+<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Journals.png" height="500"><br>
+### 7.2.3 Journals
+### 7.2.4 Search Journals
+<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/WriteJournal.png" height="500"><br>
+### 7.2.4 Write Journal
+<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/SelfAware.png" height="500"><br>
+### 7.2.5 Self Aware
+<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Statistics.png" height="500"><br>
+### 7.2.5 Statistics
+<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Analysis.png" height="500"><br>
+### 7.2.5 Analysis
+<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Settings.png" height="500"><br>
+### 7.2.5 Setting
+
+
+

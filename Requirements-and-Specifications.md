@@ -97,22 +97,33 @@ To be specific, we target to users who:
 ### 7.2.4 Search Journals
 * Use can search specific journals with period or keywords
 * If user click calendar icon and select some period, application only show journals which were wrote in that period.
-* If user type some keywords in the search bar, application only show journals which contain at least one keyword.
+* If user type some keywords in the search bar, application only show journals which contain at least one keyword among searching keywords.
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/WriteJournal.png" height="500"><br>
 ### 7.2.4 Write Journal
+* User can start writing today’s journal by pushing center plus(+) button in bottom navigator bar and to go emotion select screen.
+* First, user can select emotion level of each emotion type and then push next button to go journal writing screen.
+* Then, user type title, today’s event, gratitude(optional) and can upload photo related to today’s event.
+* If user don’t want to upload photo, the user can also generate image related to content of journal using AI.
+* Finally, by pushing finish button, user upload today’s journal entry.
+
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/SelfAware.png" height="500"><br>
 ### 7.2.5 Self Aware
+* In self aware screen, user can see everyday self aware question and type answer to the question.
+
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Statistics.png" height="500"><br>
 ### 7.2.5 Statistics
+*
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Analysis.png" height="500"><br>
 ### 7.2.5 Analysis
+*
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Settings.png" height="500"><br>
 ### 7.2.5 Setting
+*
 
 
 

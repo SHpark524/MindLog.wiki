@@ -85,19 +85,21 @@ To be specific, we target to users who:
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/LoginSignup.png" height="500"><br>
 ### 7.2.1 Login
 * User can log in with login id and password
-* If the user previously login with certain period, automatically login and skip this screen.
-### 7.2.2 Signup
+* If the user previously log in within certain period, automatically log in and skip this screen.
+### 7.2.2 Signup 
 * User can sign up new account with username, login id, password.
 * After the user complete sign up, the user will log in automatically.
+
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Journals.png"><br>
 ### 7.2.3 Journals
 * User can see list of journal entries by the order of the recently created.
 * If user want details of each journal entry, just click journal entry and application show detail page.
 ### 7.2.4 Search Journals
-* Use can search specific journals with period or keywords
-* If user click calendar icon and select some period, application only show journals which were wrote in that period.
-* If user type some keywords in the search bar, application only show journals which contain at least one keyword among searching keywords.
+* User can search specific journals by created days or keywords in journal content.
+* If user click calendar icon and select certain period, the user only see journals which were wrote within that period.
+* If user type some keywords in the search bar, the user only see journals which contain at least one of the searching keywords. 
+
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/WriteJournal.png" height="500"><br>
 ### 7.2.4 Write Journal
@@ -110,20 +112,33 @@ To be specific, we target to users who:
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/SelfAware.png" height="500"><br>
 ### 7.2.5 Self Aware
-* In self aware screen, user can see everyday self aware question and type answer to the question.
+* In self aware screen, user can see everyday self aware question.
+* User type answer to the question and submit answer by pushing complete answer button.
+* User can see value map of itself which is created based on answers to self aware questions and journals.
+* User also see analysis about itself and core value keywords based on answers.
+* If user push show answer history button, the user can see its answers in past.
 
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Statistics.png" height="500"><br>
 ### 7.2.5 Statistics
-*
+* See various kinds of statistics about user's journal history.
+* Percentage, change trend of each emotion type in certain period (with one week or one month)
+* Keywords in the journals are visualized as word cloud. 
+
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Analysis.png" height="500"><br>
 ### 7.2.5 Analysis
-*
+* See various kinds of analysis about user's journal history and answer history to self aware question.
+* Top 5 events' summary which cause certain emotion type.
+* Value score about the user itself.
+* AI generated advice based on self value map.
+
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Settings.png" height="500"><br>
 ### 7.2.5 Setting
-*
-
+* Show user name, login id, profile image.
+* Can change login id or password.
+* If user log out, automatic log in is off from next time that user execute application.
+* User can set application configuration like fonts, theme.
 
 

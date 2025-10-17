@@ -37,8 +37,8 @@ __비고 :__
 |2025-10-11|CI for backend 구축 완료 및 PR 생성|일기 작성 화면 UI 구현 중|백엔드 db 모델 작성|GPU 서버 다중 요청 처리 방법 공부|진행 사항 없음|
 |2025-10-12|CI pr 머지, journal branch 생성 및 작업시작|일기 작성 화면 UI 구현 거의 완료|selfaware feature 중 answer, question 관련 db 연결 코드 추가 및|GPU 서버 다중 요청 비동기 처리 구현, 안드로이드 로그인 에러 메세지 UI 구현|selfaware feature writing UI 구현중|
 |2025-10-14|journal crud 완성, search 구현, 이미지 업로드 관련 작업중|진행 사항 없음|s3 setup, ec2-s3 연결 완료|Diagram 수정 및 Github Wiki 수정|진행 사항 없음|
-|2025-10-15||||||
-|2025-10-16||||||
+|2025-10-15|journal 이미지 업로드 관련 작업중|selfaware question 생성 과정 개선 및 로컬에서 작동 테스트 중|TA meeting ppt 제작, Android Diagram 제작|진행 사항 없음|진행 사항 없음|
+|2025-10-16|ai 이미지 생성 기능 작업 (웹훅), journal emotion 수정|elfaware question 생성 과정 추가 및 valuescore, valuemap 구성중|Android Diagram 제작 완료, Github wiki workflow views 부분 수정|진행 사항 없음|진행 사항 없음|
 |2025-10-17||||||
 |2025-10-18||||||
 |2025-10-19||||||

@@ -12,7 +12,7 @@
 
 ## 2.2 Class Diagrams and and Data Models
 ### 2.2.1 Frontend Class Diagram
-![frontend_class_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/4e46f942af7fd7e6c7795e166da22b30c372dfc3/docs/images/%5BSWPP%5D%20Class%20Diagram-android.drawio.png?raw=true)
+![android_class_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/%5BSWPP%5D%20Class%20Diagram-android.png)
 
 ### 2.2.2 Backend Class Diagram
 ![backend_class_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/4e46f942af7fd7e6c7795e166da22b30c372dfc3/docs/images/%5BSWPP%5D%20Class%20Diagram-backend.drawio.png?raw=true)

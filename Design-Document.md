@@ -1,5 +1,5 @@
 # Project: MindLog
-![application_logo](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/application_logo.png)
+<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/application_logo.png" height="250"><br>
 
 # 1. Document Revision History
 | Version | Date | Description |

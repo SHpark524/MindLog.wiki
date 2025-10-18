@@ -25,16 +25,28 @@
 
 ## 2.3 Implementation Details: Frontend
 | **Class** | **Method** | **Parameters** | **return** | **Description** |
-| MainActivity |  | --- | --- | --- |
-| LoginActivity |  |  |  |  |
-| SignupActivity |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| MainActivity | checkAutoLogin() | | | Automatically log in if there is token history and that history is valid |
+| LoginActivity | login() | loginId: String, password: String | | Log in with login id and password |
+| SignupActivity | signup() | username: String, loginId: String, password: String |  | Sign up new account with user name, login id, and password |
 | HomeActivity |  |  |  |  |
-| HomeActivity |  |  |  |  |
-| HomeActivity |  |  |  |  |
-| HomeActivity |  |  |  |  |
-| HomeActivity |  |  |  |  |
-| HomeActivity |  |  |  |  |
-| HomeActivity |  |  |  |  |
+| JournalFragment | loadJournals() |  |  | Load recent journals when initialize view |
+| JournalFragment |  |  |  |  |
+| JournalFragment |  |  |  |  |
+| JournalFragment |  |  |  |  |
+| JournalFragment |  |  |  |  |
+| JournalDetailFragment |  |  |  |  |
+| SelfAwareFragment |  |  |  |  |
+| AnswerHistoryFragment |  |  |  |  |
+| WriteJournalFragment |  |  |  |  |
+| StatisticFragment |  |  |  |  |
+| AnalysisFragment |  |  |  |  |
+| SettingsFragment |  |  |  |  |
+| UpdateUsernameFragment |  |  |  |  |
+| UpdateUserIdFragment |  |  |  |  |
+| UpdatePasswordFragment |  |  |  |  |
+
+
 
 ## 2.4 Implementation Details: Backend
 ### 2.4.1 API

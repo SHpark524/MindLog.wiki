@@ -31,21 +31,30 @@
 | SignupActivity | signup() | username: String, loginId: String, password: String |  | Sign up new account with user name, login id, and password |
 | HomeActivity |  |  |  |  |
 | JournalFragment | loadJournals() |  |  | Load recent journals when initialize view |
-| JournalFragment |  |  |  |  |
-| JournalFragment |  |  |  |  |
-| JournalFragment |  |  |  |  |
-| JournalFragment |  |  |  |  |
-| JournalDetailFragment |  |  |  |  |
-| SelfAwareFragment |  |  |  |  |
-| AnswerHistoryFragment |  |  |  |  |
-| WriteJournalFragment |  |  |  |  |
-| StatisticFragment |  |  |  |  |
-| AnalysisFragment |  |  |  |  |
-| SettingsFragment |  |  |  |  |
-| UpdateUsernameFragment |  |  |  |  |
-| UpdateUserIdFragment |  |  |  |  |
-| UpdatePasswordFragment |  |  |  |  |
-
+| JournalFragment | loadMoreJournals() | cursorId: int |  | Load more after last journals when you scroll down and reach end of the loaded journals |
+| JournalFragment | showDetail() | journalId: int |  | Show detail content of specific journal entry by popping up Journal Detail view(JournalDetailFragment) |
+| JournalFragment | deleteJournal() | journalId: int |  | Delete specific journal |
+| JournalFragment | refresh() | |  | Refresh and reload journals when you create, update, or delete some journals |
+| JournalFragment | search() | keywords: String, from: String, to: String |  | Search specific journals which satisfy search conditions |
+| JournalDetailFragment | editJournal() | journalId: int |  | Show view same as WriteJournalFragment, but filled with original journal contents |
+| JournalDetailFragment | deleteJournal() | journalId: int |  | Delete specific journal |
+| SelfAwareFragment | loadQuestion() |  |  | Load and show one question which is helpful for self awaring |
+| SelfAwareFragment | submitAnswer() |  |  | Submit answer to self aware question |
+| SelfAwareFragment | showValueMap() |  |  | show value map created based by answer history |
+| QAHistoryFragment | loadHistory() |  |  | Load recent question and answer pairs when initialize view |
+| QAHistoryFragment | loadMoreHistory() |  |  | Load more after last journals when you scroll down and reach end of the loaded journals |
+| WriteJournalFragment | uploadJournal() | title: String, content: String, gratitude: String?, emotions: Map<String, Int>, image_url: String |  | finish to write journal and upload to the server |
+| WriteJournalFragment | generateImage() | content: String |  | Send request to generate image based on content of journal |
+| StatisticFragment | showEmotionFrequency() | period_type: String |  | Load and show statistic about frequency of each emotion type during specific period (e.g. a week or a month) in bar graph or pie graph format |
+| StatisticFragment | showEmotionTrend() | emotion: String, period_type: String |  | Load and show statistic about trend of specific emotion type during specific period (e.g. a week or a month) in line graph format |
+| StatisticFragment | showWordCloud() | period_type: String |  | Load and show frequencies of keywords in journals during specific period (e.g. a week or a month) in word cloud format |
+| AnalysisFragment | showEmotionCauseEvent() | emotion: String, period_type: String |  | Load and show top 5 events causing specific emotion |
+| AnalysisFragment | showValueScore() |  |  | Load and show user's value score of each category |
+| AnalysisFragment | showAdvice() |  |  | Show AI generated comment for user's self aware and improvement |
+| SettingsFragment | logout() |  |  | Log out from current account |
+| SettingsFragment | removeAccount() | | | Remove current account and all information |
+| SettingsFragment | updateUsername() | | | Update account's user name |
+| SettingsFragment | updatePassword() | | | Update account's password for security |
 
 
 ## 2.4 Implementation Details: Backend
@@ -58,6 +67,11 @@
 | Verify Access Token | Auth | POST | /auth/verify |
 | Refresh Token | Auth | POST | /auth/refresh |
 | Get my user information  | User | GET | /user/me |
+| | | Journal | |
+| | | Journal | | 
+| | | Journal | | 
+| | | Journal | |  
+
 - Auth
     - Signup
         - endpoint: `/auth/signup`

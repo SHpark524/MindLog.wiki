@@ -61,16 +61,16 @@
 ### 2.4.1 API
 | **Name** | **Domain** | **Method** | **URL** |
 | --- | --- | --- | --- |
-| Signup | Auth | POST | /auth/signup |
-| Login | Auth | POST | /auth/login |
-| Logout | Auth | POST | /auth/logout |
-| Verify Access Token | Auth | POST | /auth/verify |
-| Refresh Token | Auth | POST | /auth/refresh |
-| Get my user information  | User | GET | /user/me |
-| | | Journal | |
-| | | Journal | | 
-| | | Journal | | 
-| | | Journal | |  
+| Signup | Auth | POST | `/auth/signup` |
+| Login | Auth | POST | `/auth/login` |
+| Logout | Auth | POST | `/auth/logout` |
+| Verify Access Token | Auth | POST | `/auth/verify` |
+| Refresh Token | Auth | POST | `/auth/refresh` |
+| Get my user information  | User | GET | `/user/me`|
+|  | Journal | | `` |
+|  | Journal | | `` |
+|  | Journal | | `` |
+
 
 - Auth
     - Signup

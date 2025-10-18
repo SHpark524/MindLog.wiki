@@ -67,10 +67,25 @@
 | Verify Access Token | Auth | POST | `/auth/verify` |
 | Refresh Token | Auth | POST | `/auth/refresh` |
 | Get my user information  | User | GET | `/user/me`|
-|  | Journal | | `` |
-|  | Journal | | `` |
-|  | Journal | | `` |
-
+| Update user name | User | PATCH | `/user/username`|
+| Update password | User | PATCH | `/user/password`|
+| Upload journal | Journal | POST | `/journal/` |
+| Get list of journals | Journal | GET | `/journal/user/{user_id}` |
+| Get list of journals which satisfy search conditions | Journal | GET | `/journal/search` |
+| Get a specific journal | Journal | GET | `/journal/{journal_id}` |
+| Update specific journal | Journal | PATCH | `/journal/{journal_id}` |
+| Upload journal image | Journal | POST | `/journal/{journal_id}/image` |
+| Request AI image generation based on content | Journal | POST | `/journal/{journal_id}/generate-image` |
+| Get today's self aware question | SelfAware | GET | `/selfaware/question` |
+| Sumbit answer responding to question | SelfAware | POST | `/selfaware/answer/{question_id}` |
+| Get question answer pairs history | SelfAware | GET | `/selfaware/{user_id}` |
+| Get value map which is created based on self aware answer history | SelfAware | GET | `/selfaware/valuemap` |
+| Get emotion frequency data | Statistic | GET | `/statistic/emotion-frequency` |
+| Get emotion change trend data | Statistic | GET | `/statistic/emotion-trend` |
+| Get keywords data in journals | Statistic | GET | `/statistic/keywords` |
+| Get top 5 events which caused specific emotion | Analaysis | GET | `/analysis/emotion-causing-events` |
+| Get value scores analyzed from self aware answer | Analaysis | GET | `/analysis/valuescores` |
+| Get AI generated advice based on analysis of user | Analaysis | GET | `/analysis/advice` |
 
 - Auth
     - Signup

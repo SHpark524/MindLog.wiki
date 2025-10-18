@@ -25,9 +25,16 @@
 
 ## 2.3 Implementation Details: Frontend
 | **Class** | **Method** | **Parameters** | **return** | **Description** |
-| --- | --- | --- | --- | --- |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| MainActivity |  | --- | --- | --- |
+| LoginActivity |  |  |  |  |
+| SignupActivity |  |  |  |  |
+| HomeActivity |  |  |  |  |
+| HomeActivity |  |  |  |  |
+| HomeActivity |  |  |  |  |
+| HomeActivity |  |  |  |  |
+| HomeActivity |  |  |  |  |
+| HomeActivity |  |  |  |  |
+| HomeActivity |  |  |  |  |
 
 ## 2.4 Implementation Details: Backend
 ### 2.4.1 API

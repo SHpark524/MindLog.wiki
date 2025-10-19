@@ -2,6 +2,7 @@
 | Version | Date | Description |
 | --- | --- | --- |
 | Rev 1.0 | 2025-10-05 | Initial version |
+| Rev 1.1 | 2025-10-19 | Update functional requirements, user interface requirements|
 
 # 2. Project Abstract
 __MindLog__ is a mobile diary application designed to help individuals not only record their daily lives but also gain deeper insights into their emotional well-being through AI-driven analysis.

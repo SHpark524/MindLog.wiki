@@ -5,6 +5,7 @@
 | Version | Date | Description |
 | --- | --- | --- |
 | Rev 1.0 | 2025-10-05 | Initial version |
+| Rev 1.9 | 2025-10-19 | Updated implementation details, android class diagram, user interface requirements |
 
 # 2. System Design
 ## 2.1 System Architecture

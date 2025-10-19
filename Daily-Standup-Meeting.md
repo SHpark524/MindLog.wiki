@@ -39,6 +39,6 @@ __비고 :__
 |2025-10-14|journal crud 완성, search 구현, 이미지 업로드 관련 작업중|진행 사항 없음|s3 setup, ec2-s3 연결 완료|Diagram 수정 및 Github Wiki 수정|진행 사항 없음|
 |2025-10-15|journal 이미지 업로드 관련 작업중|진행 사항 없음|selfaware question 생성 과정 개선 및 로컬에서 작동 테스트 중|TA meeting ppt 제작, Android Diagram 제작|진행 사항 없음|
 |2025-10-16|ai 이미지 생성 기능 작업 (웹훅), journal emotion 수정|진행 사항 없음|elfaware question 생성 과정 추가 및 valuescore, valuemap 구성중|Android Diagram 제작 완료, Github wiki workflow views 부분 수정|진행 사항 없음|
-|2025-10-17||||||
-|2025-10-18||||||
+|2025-10-17|journal keywords extraction 작업중|지난 스크럼 및 회의 기록 살펴보기 및 진행상황 작성, 일기 작성 UI 구현 재시작|selfaware question 구성 및 API 테스트 완료, value_map 추출 기능 작업, DDD 구조 변경 및 브랜치 추가|Wireframe 일부 수정|Selfaware question UI 작성 중|
+|2025-10-18|feature/backend/journal PR, 수정|일기 작성 UI 구현 완료(push 완료), immerse mode 적용(안드로이드 기본 상태바, 내비게이션바 안 보이게)|selfaware-ddd 파일 구조에 맞게 변경|PR 리뷰, iteration-2-demo 브랜치 설정, github wiki design Implementation Detail 부분 수정|Selfaware question '나 알아보기' 및 '답변기록' UI 작성 중 - 피그마 xml 추출 후 구현 중|
 |2025-10-19||||||

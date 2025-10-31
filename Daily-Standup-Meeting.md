@@ -41,4 +41,27 @@ __비고 :__
 |2025-10-16|ai 이미지 생성 기능 작업 (웹훅), journal emotion 수정|진행 사항 없음|elfaware question 생성 과정 추가 및 valuescore, valuemap 구성중|Android Diagram 제작 완료, Github wiki workflow views 부분 수정|진행 사항 없음|
 |2025-10-17|journal keywords extraction 작업중|지난 스크럼 및 회의 기록 살펴보기 및 진행상황 작성, 일기 작성 UI 구현 재시작|selfaware question 구성 및 API 테스트 완료, value_map 추출 기능 작업, DDD 구조 변경 및 브랜치 추가|Wireframe 일부 수정|Selfaware question UI 작성 중|
 |2025-10-18|feature/backend/journal PR, 수정|일기 작성 UI 구현 완료(push 완료), immerse mode 적용(안드로이드 기본 상태바, 내비게이션바 안 보이게)|selfaware-ddd 파일 구조에 맞게 변경|PR 리뷰, iteration-2-demo 브랜치 설정, github wiki design Implementation Detail 부분 수정|Selfaware question '나 알아보기' 및 '답변기록' UI 작성 중 - 피그마 xml 추출 후 구현 중|
-|2025-10-19||||||
+|2025-10-19|PR 관련 수정, iter2 demo 수정
+|기존 UI 백엔드와 맞지 않는 부분 수정|PR에 리뷰 반영하여 selfaware코드 수정, 기능 구체화 논의|iteration-2-demo 브랜치 설정 완료, iteration 2 github wiki update 완료|진행 사항 없음|
+
+# Iteration 2
+__기간 :__
+2025-10-20 ~ 2025-11-02 (22:00)
+
+__비고 :__ 
+2025-10-20, 2025-10-27 주간 회의 대체
+
+||신지원|박선홍|이태현|김우성|최정주|
+|-----|----|----|----|----|----|
+|2025-10-21|진행 사항 없음|진행 사항 없음|진행 사항 없음|SelfAware 기능 기본 UI 및 application logic 구현|진행 사항 없음|
+|2025-10-22|feature/backend/journal 기능 수정 및 보강 (이미지 생성 open ai api), meeting slide 수정|Branch merge conflict 해결 및 구조 수정|meeting slide 확인, Question 생성 (single category) 코드 추가, model.py attributes 정리, response schema 확인|HomeActivity 및 navigation bar 구현, TA meeting slide 수정|진행 사항 없음|
+|2025-10-23|open ai 프롬프트 테스트|브랜치 머지 완료 및 기존 UI 리팩토링|selfaware 구체화 문서에 있는 모든 endpoint, 기능 구현 완료|Statistics, Analysis 화면 UI 구현|진행 사항 없음|
+|2025-10-24|feature/backend/journal 이미지 생성 기능 수정, response structure 수정|일기 작성 api 연결|backend selfaware 코드 리뷰, notion selfaware 기능 구체화 문서에 todo 추가|Statistics, Analysis 화면 그래프 UI 구현, backend selfaware 부분 리뷰 및 수정|중간발표 PPT 초안 작성 완료|
+|2025-10-25|feature/backend/journal 최종 수정 및 머지 완료|저널 피드, 저널 수정 및 삭제 api 연결, 검색 기능 추가|backend selfaware 코드 수정, swagger test 통과 완료, 관련 swagger test log 작성|SelfAware android application logic 구현, backend selfaware 수정|진행 사항 없음|
+|2025-10-26|진행 사항 없음|일기 작성 이미지 업로드 구현중|진행 사항 없음|Midterm presentation ppt 수정|Midterm presentation ppt 수정|
+|2025-10-28|진행 사항 없음|ui 색상 변경, 일기 작성 이미지 업로드 구현중|Midterm Presentation Review|진행 사항 없음|진행 사항 없음|
+|2025-10-29|fix/backend/journal 브랜치 (저널기능수정) 및 PR 생성|이미지 업로드 기능 구현|Android SelfAware 기능 Unit Test, duplicated question problem 해결|Android SelfAware 기능 Unit Test|진행 사항 없음|
+|2025-10-30|Statistics 기능 구현중|이미지 업로드 및 ai 이미지 생성 구현 거의 완료(저널 수정 시 업로드 로직 수정중)|personality_insight 구현중|Android SelfAware 기능 UI, Integration Test 구현 중|진행 사항 없음|
+|2025-10-31||||||
+|2025-11-01||||||
+|2025-11-02||||||

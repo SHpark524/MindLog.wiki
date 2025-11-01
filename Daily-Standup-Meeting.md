@@ -44,7 +44,7 @@ __비고 :__
 |2025-10-19|PR 관련 수정, iter2 demo 수정
 |기존 UI 백엔드와 맞지 않는 부분 수정|PR에 리뷰 반영하여 selfaware코드 수정, 기능 구체화 논의|iteration-2-demo 브랜치 설정 완료, iteration 2 github wiki update 완료|진행 사항 없음|
 
-# Iteration 2
+# Iteration 3
 __기간 :__
 2025-10-20 ~ 2025-11-02 (22:00)
 

@@ -275,6 +275,10 @@ backend/
          └── test_analysis_endpoints.py
 
 ```
+
+__Android__
+
+
 ```bash
 android/
  ├── app/src/test/java/...           # Local Unit Tests (ViewModel, Repository)

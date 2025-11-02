@@ -282,7 +282,7 @@ __Android__
 ```bash
 android/
  ├── app/src/test/java/...           # Local Unit Tests (ViewModel, Repository)
- ├── app/src/androidTest/java/...    # Instrumentation / UI Tests
+ └──app/src/androidTest/java/...    # Instrumentation / UI Tests
 ```
 
 ## 3.2 Acceptance Testing

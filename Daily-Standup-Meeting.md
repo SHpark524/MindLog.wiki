@@ -62,6 +62,6 @@ __비고 :__
 |2025-10-28|진행 사항 없음|ui 색상 변경, 일기 작성 이미지 업로드 구현중|Midterm Presentation Review|진행 사항 없음|진행 사항 없음|
 |2025-10-29|fix/backend/journal 브랜치 (저널기능수정) 및 PR 생성|이미지 업로드 기능 구현|Android SelfAware 기능 Unit Test, duplicated question problem 해결|Android SelfAware 기능 Unit Test|진행 사항 없음|
 |2025-10-30|Statistics 기능 구현중|이미지 업로드 및 ai 이미지 생성 구현 거의 완료(저널 수정 시 업로드 로직 수정중)|personality_insight 구현중|Android SelfAware 기능 UI, Integration Test 구현 중|진행 사항 없음|
-|2025-10-31||||||
-|2025-11-01||||||
+|2025-10-31|journal test 작성중|이미지 업로드 및 ai 이미지 생성 구현 완료, 감정 선택 수치 변경, 사소한 ui 수정|진행 사항 없음|Android SelfAware 기능 UI, Integration Test 구현 중|진행 사항 없음|
+|2025-11-01|journal statistics PR 생성|immerse mode, 일기 상세 보기 화면 및 키워드 구현|Personality_Insight(Comprehensive Analysis) 구현중|Github Wiki Test 부분 업데이트|진행 사항 없음|
 |2025-11-02||||||

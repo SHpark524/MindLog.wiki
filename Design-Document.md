@@ -245,10 +245,46 @@ __Frontend__
 
 The MVVM pattern naturally isolates testable logic, allowing for distinct targets for each layer.
 
+### 3.1.3 Test Organization & Directory Structure
+
+__Backend__
+
+```bash
+backend/
+ ├── app/
+ │   ├── common/            # Common utility codes
+ │   ├── core/              # Core business logic
+ │   ├── database/          # DB access layer
+ │   └── features/          # Backend logic for each feature (FastAPI)
+ │       ├── auth
+ │       ├── journal
+ │       ├── selfaware
+ │       ├── statistic
+ │       └── analysis
+ │
+ └── tests/
+     ├── unit/
+     │   ├── test_services.py
+     │   ├── test_models.py
+     │   └── test_repositories.py
+     └── integration/
+         ├── test_auth_endpoints.py
+         ├── test_journal_endpoints.py
+         ├── test_selfaware_endpoints.py
+         ├── test_statistic_endpoints.py
+         └── test_analysis_endpoints.py
+
+```
+```bash
+android/
+ ├── app/src/test/java/...           # Local Unit Tests (ViewModel, Repository)
+ ├── app/src/androidTest/java/...    # Instrumentation / UI Tests
+```
 
 ## 3.2 Acceptance Testing
-* __Given__ I am on the registration screen, __When__ I enter a valid email and a password and submit the form, __Then__ I should be registered, logged in, and directed to the app's main feature screen.
-* __Given__ I am on the "Create New Journal" screen, __When__ I select at least one emotion, write text for the daily event, and complete the gratitude field (optional), __Then__ the entry is saved successfully with all three data points associated with today's date.
-* __Given__ I am on the dashboard, __When__ I tap the "View Emotion Trend" button, __Then__ a line or bar graph is displayed showing the frequency or intensity of my top 5 emotions over the default period (e.g., 30 days).
-* __Given__ a new set of self-awareness questions is available, __When__ I open the dedicated "Self-Awareness" section and submit my answers, __Then__ the responses are saved and used to update my internal personality profile model.
-* __Given__ I access the "Profile/Statistics" page, __When__ the page loads, __Then__ the following metrics are accurately displayed: Join Date, Total Number of Entries, Last Written Date, and the current Consecutive Writing Streak (e.g., 15 days).
+* __Given__ that the user is on the sign up screen, __When__ the user enter a valid username, login id and a password and submit the form, __Then__ the user should be signed up, logged in, and directed to the app's home screen.
+* __Given__ that the user is on the "Create New Journal" screen, __When__ the user select at least one emotion, write text for the daily event, and complete the gratitude field (optional), __Then__ the entry is saved successfully with all three data points associated with today's date.
+* __Given__ that the user is on the dashboard, __When__ the user tap the statistic button on navigator bar, __Then__ the user can see various kinds of statistic about journals like graph showing the ratio and change trend of specific emotion type over some period or summary of events which caused certain emotion type.
+* __Given__ that the user is on the journal screen, __When__ the user select certain period or type specific keywords, __Then__ only journal entries which were created in that period or related to that keywords are shown to the user.
+* __Given__ that the user has answered a sufficient number of self-aware questions, __When__ the application analyzes the answers, __Then__ the user can see a comprehensive analysis result based on psychological frameworks such as the Five-Factor Model of Personality and specific advice or guidance linked to their analysis on the analysis screen.
+* __Given__ the user access the "Profile/Statistics" page, __When__ the page loads, __Then__ the following metrics are accurately displayed: Join Date, Total Number of Entries, Last Written Date, and the current Consecutive Writing Streak (e.g., 15 days).

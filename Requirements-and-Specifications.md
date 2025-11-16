@@ -4,6 +4,7 @@
 | Rev 1.0 | 2025-10-05 | Initial version |
 | Rev 1.1 | 2025-10-19 | Update functional requirements, user interface requirements |
 | Rev 1.2 | 2025-11-02 | Update functional and non-functional requirements |
+| Rev 1.3 | 2025-11-16 | Update user interface requirements |
 
 # 2. Project Abstract
 __MindLog__ is a mobile diary application designed to help individuals not only record their daily lives but also gain deeper insights into their emotional well-being through AI-driven analysis.
@@ -117,26 +118,28 @@ To be specific, we target to users who:
 * If user push show answer history button, the user can see its answers in past.
 
 
-<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Statistics.png" height="500"><br>
-### 7.2.5 Statistics
+<img width="540" height="1200" alt="Screenshot_20251116_192332" src="https://github.com/user-attachments/assets/e172dbe6-a1be-4d15-9d75-a18ed63b3850" />
+<img width="540" height="1200" alt="Screenshot_20251116_192336" src="https://github.com/user-attachments/assets/3a7775b2-1ddc-4d6a-9e51-8c1dcb2e8d29" />
+
+### 7.2.6 Statistics
 * See various kinds of statistics about user's journal history.
 * Percentage, change trend of each emotion type in certain period (with one week or one month)
+* Top 5 events' summary which cause certain emotion type.
 * Keywords in the journals are visualized as word cloud. 
 
+<img width="540" height="1200" alt="Screenshot_20251116_192342" src="https://github.com/user-attachments/assets/889e2aee-b07e-4201-a47b-8bbe76c2785a" />
+<img width="540" height="1200" alt="Screenshot_20251116_192435" src="https://github.com/user-attachments/assets/b9eb64c6-7683-48ea-af87-8f109988f8ec" />
 
-<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Analysis.png" height="500"><br>
-### 7.2.5 Analysis
+### 7.2.7 Analysis
 * See various kinds of analysis about user's journal history and answer history to self aware question.
-* Top 5 events' summary which cause certain emotion type.
-* Value score about the user itself.
-* AI generated advice based on self value map.
+* User type according to NEO-PI scores calculated from self-aware answers.
+* Comprehensive analysis through the Big5 factors.
+* Personal advices based on various psychological theories.
 
 
 <img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/Settings.png" height="500"><br>
-### 7.2.5 Setting
+### 7.2.8 Setting
 * Show user name, login id, profile image.
 * Can change login id or password.
 * If user log out, automatic log in is off from next time that user execute application.
 * User can set application configuration like fonts, theme.
-
-

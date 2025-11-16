@@ -41,8 +41,7 @@ __비고 :__
 |2025-10-16|ai 이미지 생성 기능 작업 (웹훅), journal emotion 수정|진행 사항 없음|elfaware question 생성 과정 추가 및 valuescore, valuemap 구성중|Android Diagram 제작 완료, Github wiki workflow views 부분 수정|진행 사항 없음|
 |2025-10-17|journal keywords extraction 작업중|지난 스크럼 및 회의 기록 살펴보기 및 진행상황 작성, 일기 작성 UI 구현 재시작|selfaware question 구성 및 API 테스트 완료, value_map 추출 기능 작업, DDD 구조 변경 및 브랜치 추가|Wireframe 일부 수정|Selfaware question UI 작성 중|
 |2025-10-18|feature/backend/journal PR, 수정|일기 작성 UI 구현 완료(push 완료), immerse mode 적용(안드로이드 기본 상태바, 내비게이션바 안 보이게)|selfaware-ddd 파일 구조에 맞게 변경|PR 리뷰, iteration-2-demo 브랜치 설정, github wiki design Implementation Detail 부분 수정|Selfaware question '나 알아보기' 및 '답변기록' UI 작성 중 - 피그마 xml 추출 후 구현 중|
-|2025-10-19|PR 관련 수정, iter2 demo 수정
-|기존 UI 백엔드와 맞지 않는 부분 수정|PR에 리뷰 반영하여 selfaware코드 수정, 기능 구체화 논의|iteration-2-demo 브랜치 설정 완료, iteration 2 github wiki update 완료|진행 사항 없음|
+|2025-10-19|PR 관련 수정, iter2 demo 수정|기존 UI 백엔드와 맞지 않는 부분 수정|PR에 리뷰 반영하여 selfaware코드 수정, 기능 구체화 논의|iteration-2-demo 브랜치 설정 완료, iteration 2 github wiki update 완료|진행 사항 없음|
 
 # Iteration 3
 __기간 :__
@@ -64,4 +63,26 @@ __비고 :__
 |2025-10-30|Statistics 기능 구현중|이미지 업로드 및 ai 이미지 생성 구현 거의 완료(저널 수정 시 업로드 로직 수정중)|personality_insight 구현중|Android SelfAware 기능 UI, Integration Test 구현 중|진행 사항 없음|
 |2025-10-31|journal test 작성중|이미지 업로드 및 ai 이미지 생성 구현 완료, 감정 선택 수치 변경, 사소한 ui 수정|진행 사항 없음|Android SelfAware 기능 UI, Integration Test 구현 중|진행 사항 없음|
 |2025-11-01|journal statistics PR 생성|immerse mode, 일기 상세 보기 화면 및 키워드 구현|Personality_Insight(Comprehensive Analysis) 구현중|Github Wiki Test 부분 업데이트|진행 사항 없음|
-|2025-11-02||||||
+|2025-11-02|진행 사항 없음|피드 화면에서 키워드 구현 및 키워드 로직 수정|Today: Personality_Insight(Comprehensive Analysis) 구현중 (SelfAware -> IPIP-NEO-PI 형식 -> Big 5 score -> comment [rule-based] 구현 완료, api 연결 및 버그 수정 중, 내일 중으로 완성 예정)|Iteration-3-demo 설정 및 README 작성|wiki 일부 수정|
+
+# Iteration 4
+__기간 :__
+2025-11-03 ~ 2025-11-16 (22:00)
+
+__비고 :__ 
+2025-11-03, 2025-11-10 주간 회의 대체
+
+||신지원|박선홍|이태현|김우성|최정주|
+|-----|----|----|----|----|----|
+|2025-11-04|진행 사항 없음|UI 여백 수정, 감정 태그 일기 피드 및 상세 화면에 추가|selfaware 일부 로직 수정 (big_5) 및 버그 수정|Self Aware 화면 수정, Analysis 화면 UI 수정|진행 사항 없음|
+|2025-11-05|erd 업데이트, he 앱 테스트|이미지 업로드 오류 수정|selfaware-ddd branch he 전 최종본 작성 및 he branch로 merge, aws ec2 alembic merge, deploy, he test data 생성 및 등록, UI 리뷰, selfaware api 문서 작성, unsigned apk -> signed apk|Heuristic Evaluation을 위한 UI 일부 조정 및 데모 데이터 생성|진행 사항 없음|
+|2025-11-06|fix-keyword/backend/journal|일기 작성 화면에서 이미지 업로드 로딩 구현|neo-pi score prompt 오류 수정|SelfAware 화면 UI 수정|진행 사항 없음|
+|2025-11-07|search journal 반환 순서 수정|감정 선택된 항목 돌아가도 유지되게 수정, 일기 작성 빈 필드 에러 메세지 구체화|진행 사항 없음|진행 사항 없음|진행 사항 없음|
+|2025-11-08|진행 사항 없음|진행 사항 없음|big 5 기반 personality_comment 추출 기능 구현 완료 (오류 수정) (점수 추출 6분 / comment 생성 3분 => 대략 9분)|SelfAware UI Test 구현, Statistics 기능 application logic 구현|진행 사항 없음|
+|2025-11-09|update journal debugging, journal integration test|피드 화면 돌아올 때 위치 유지 수정중|analysis 기능 구성 중 (api 구조 구성, model 구성, 일부 service 구현)|Statistics Application Logic 구현 완료, Unit Test 구현 완료, Analysis 화면 Application Logic 임시 구현 완료|진행 사항 없음|
+|2025-11-11|update journal 버그 최종 수정, journal test code PR|피드 화면 돌아올 때 위치 유지, 이미지 생성 로딩창 미리보기 상자에 표시|Analysis 기능 구체화 문서의 api 구조에 맞게 api draft 모두 구현 완료 (문장 길이 제한, update api 제거 후 자동화 제외)|SelfAware, Statistics UI/Integration Test 완료, Auth 기능 수정|진행 사항 없음|
+|2025-11-12|진행 사항 없음|journal unit test 작성중|analysis 기능 구현 완료 (analysis 생성, 업데이트 자동화), swagger test 통과, selfaware test code 작성중|안드로이드 Auth 기능 수정 완료, Unit Test 구현 완료|진행 사항 없음|
+|2025-11-13|user field 추가 및 image generation 수정, user 기능 수정 및 추가|journal unit test 완료|analysis unit test 진행, 버그 수정 중|Auth 기능 UI test 구현 완료|진행 사항 없음|
+|2025-11-14|fix/backend/user-and-journal pr 생성|journal integration test 작성중|진행 사항 없음|Analysis application logic 수정 및 Unit Test 구현|진행 사항 없음|
+|2025-11-15|user table field 수정 (age -> birthdate)|search by keyword 구현 완료|analysis, selfaware unit test 작업중 (repo완, service작성중)|Analysis 기능 UI 구상 및 UI, Integration test 구현|진행 사항 없음|
+|2025-11-16||||||

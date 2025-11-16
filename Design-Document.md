@@ -7,6 +7,7 @@
 | Rev 1.0 | 2025-10-05 | Initial version |
 | Rev 1.1 | 2025-10-19 | Updated app logo, android class diagram, implementation details |
 | Rev 1.2 | 2025-11-02 | Update test plan |
+| Rev 1.3 | 2025-11-16 | Updated implementation details, acceptance testing |
 
 # 2. System Design
 ## 2.1 System Architecture
@@ -40,6 +41,9 @@
 | JournalFragment | search() | keywords: String, from: String, to: String |  | Search specific journals which satisfy search conditions |
 | JournalDetailFragment | editJournal() | journalId: int |  | Show view same as WriteJournalFragment, but filled with original journal contents |
 | JournalDetailFragment | deleteJournal() | journalId: int |  | Delete specific journal |
+| JournalKeywordSearchFragment | loadJournals() | keyword: String |  | Load journals that match the given keyword and show them in the search result list |
+| JournalKeywordSearchFragment | loadMoreJournals() |  |  | Load additional journals for the same keyword when user scrolls near the end of the list |
+| JournalKeywordSearchFragment | showDetail() | journalId: int |  | Open JournalDetailActivity to show detail content of the selected journal from search results |
 | SelfAwareFragment | loadQuestion() |  |  | Load and show one question which is helpful for self awaring |
 | SelfAwareFragment | submitAnswer() |  |  | Submit answer to self aware question |
 | SelfAwareFragment | showValueMap() |  |  | show value map created based by answer history |
@@ -204,6 +208,527 @@
               "error": null
             }
             ```
+- Journal
+    - Create Journal
+        - endpoint: `POST /journal`
+        - authentication needed (Bearer Token)
+        - request
+            
+            ```json
+            {
+              "title": "string",
+              "content": "string",
+              "emotions": {
+                "additionalProp1": 0,
+                "additionalProp2": 0,
+                "additionalProp3": 0
+              },
+              "gratitude": "string"
+            }
+            ```
+                        
+            ```json
+            "emotions": {
+                "happy": 1,
+                "sad": 3,
+                "anxious": 1,
+                "calm": 3,
+                "lethargic": 4,
+              }
+            ```
+            
+        - response
+            
+            ```json
+            {
+              "id": 0,
+              "title": "string",
+              "content": "string",
+              "emotions": [
+                {
+                  "emotion": "string",
+                  "intensity": 0
+                }
+              ],
+              "keywords": [
+                {
+                  "keyword": "string",
+                  "emotion": "string",
+                  "summary": "string",
+                  "weight": 1
+                }
+              ],
+              "image_s3_keys": "string",
+              "gratitude": "string",
+              "created_at": "2025-10-29T13:02:33.239Z"
+            }
+            ```
+            
+    - Get Journals of me (Logged in user) (cursor based pagination)
+        - endpoint: `GET/journal/me`
+        - authentication needed (Bearer Token)
+        - request
+            - limit : int
+            - cursor : int - Last seen Journal ID
+        - response
+            
+            ```json
+            {
+              "items": [
+                {
+                  "id": 0,
+                  "title": "string",
+                  "content": "string",
+                  "emotions": [
+                    {
+                      "emotion": "string",
+                      "intensity": 0
+                    }
+                  ],
+                  "keywords": [
+                    {
+                      "keyword": "string",
+                      "emotion": "string",
+                      "summary": "string",
+                      "weight": 1
+                    }
+                  ],
+                  "image_s3_keys": "string",
+                  "gratitude": "string",
+                  "created_at": "2025-10-29T13:03:09.426Z"
+                }
+              ],
+              "next_cursor": 0
+            }
+            ```
+            
+    - search journals
+        - endpoint: `GET/journal/search`
+        - authentication needed (Bearer Token)
+        - request
+            - start_date : date (YYYY-MM-DD)
+            - end_date : date (YYYY-MM-DD)
+            - title : str
+            - limit : int
+            - cursor : int - Last seen Journal ID
+        - response
+            
+            ```json
+            {
+              "items": [
+                {
+                  "id": 0,
+                  "title": "string",
+                  "content": "string",
+                  "emotions": [
+                    {
+                      "emotion": "string",
+                      "intensity": 0
+                    }
+                  ],
+                  "keywords": [
+                    {
+                      "keyword": "string",
+                      "emotion": "string",
+                      "summary": "string",
+                      "weight": 1
+                    }
+                  ],
+                  "image_s3_keys": "string",
+                  "gratitude": "string",
+                  "created_at": "2025-10-29T13:03:09.426Z"
+                }
+              ],
+              "next_cursor": 0
+            }
+            ```
+            
+    - get a journal by id
+        - endpoint: `GET/journal/{journal_id}`
+        - authentication needed (Bearer Token)
+        - request
+            - journal_id: int
+        - response
+            
+            ```json
+            {
+              "id": 0,
+              "title": "string",
+              "content": "string",
+              "emotions": [
+                {
+                  "emotion": "string",
+                  "intensity": 0
+                }
+              ],
+              "keywords": [
+                {
+                  "keyword": "string",
+                  "emotion": "string",
+                  "summary": "string",
+                  "weight": 1
+                }
+              ],
+              "image_s3_keys": "string",
+              "gratitude": "string",
+              "created_at": "2025-10-29T13:02:33.239Z"
+            }
+            ```
+            
+    - Update journal
+        - endpoint: `PATCH/journal/{journal_id}`
+        - authentication needed (Bearer Token)
+        - request
+            - journal_id: int
+            - body
+                
+                ```json
+                {
+                  "title": "string",
+                  "content": "string",
+                  "gratitude": "string"
+                }
+                ```
+                
+        - response
+            
+            ```json
+            "Update Success"
+            ```
+            
+    - Delete journal
+        - endpoint: `DELETE /journal/{journal_id}`
+        - authentication needed (Bearer Token)
+        - request
+            - journal_id: int
+        - response
+            
+            ```json
+            "Delete Success"
+            ```
+            
+    - Generate presigned url for uploading
+        - endpoint: `POST /journal/{journal_id}/image`
+        - authentication needed (Bearer Token)
+        - request
+            - journal_id: int
+            - body
+                
+                ```json
+                {
+                  "filename": "string",
+                  "content_type": "string"
+                }
+                ```
+                
+                allowed file ContentType
+                
+                ```json
+                ALLOWED_IMAGE_TYPES = {
+                    "image/jpeg",
+                    "image/png",
+                    "image/gif",
+                    "image/webp",
+                }
+                ```
+                
+        - response
+            
+            ```json
+            {
+              "presigned_url": "string",
+              "file_url": "string",
+              "s3_key": "string"
+            }
+            ```
+                        
+    - Complete image upload
+        - endpoint: `POST /journal/{journal_id}/image/complete`
+        - authentication needed (Bearer Token)
+        - request
+            - journal_id: int
+            - body
+                
+                ```json
+                {
+                  "s3_key": "string"
+                }
+                ```
+                
+        - response
+            
+            ```json
+            {
+              "id": 0,
+              "journal_id": 0,
+              "s3_key": "string",
+              "created_at": "2025-10-24T16:04:44.945Z"
+            }
+            ```
+                        
+    - AI image generation
+        - endpoint: `POST /journal/image/generate`
+        - request
+            - body
+                
+                ```json
+                {
+                  "style": "string",
+                  "content": "string"
+                }
+                ```
+                
+        - response
+            
+            ```json
+            {
+              "image_base64": "string"
+            }
+            ```
+                        
+    - Extract Keywords
+        - endpoint: `POST /journal/{journal_id}/analyze`
+        - authentication needed (Bearer Token)
+        - request
+            - journal_id: int
+        - response
+            
+            ```json
+            {
+              "data": [
+                {
+                  "keyword": "string",
+                  "emotion": "string",
+                  "summary": "string",
+                  "weight": 1
+                }
+              ]
+            }
+            ```
+            
+    - Search journals by keyword
+        - endpoint: `GET /journal/search-keyword`
+        - authentication needed (Bearer Token)
+        - request
+            - keyword: str
+            - limit : int
+            - cursor : int - Last seen Journal ID
+        - response
+            
+            ```json
+            {
+              "items": [
+                {
+                  "id": 0,
+                  "title": "string",
+                  "content": "string",
+                  "emotions": [
+                    {
+                      "emotion": "string",
+                      "intensity": 0
+                    }
+                  ],
+                  "keywords": [
+                    {
+                      "keyword": "string",
+                      "emotion": "string",
+                      "summary": "string",
+                      "weight": 1
+                    }
+                  ],
+                  "image_s3_keys": "string",
+                  "gratitude": "string",
+                  "created_at": "2025-10-29T13:05:36.710Z"
+                }
+              ],
+              "next_cursor": 0
+            }
+            ```
+            
+- Selfaware
+    - Search question by id
+        - endpoint: `GET /question/{question_id}`
+        - request
+            - question_id : int
+        - response
+        
+        ```json
+        {
+          "id": 0,
+          "question_type": "string",
+          "text": "string",
+          "created_at": "2025-11-05T17:52:32.444Z"
+        }
+        ```
+        
+    - Create or return question
+        - endpoint: `GET /question`
+        - request
+            - date : date (YYYY-MM-DD)
+        - response
+        
+        ```json
+        {
+          "question": {
+            "id": 0,
+            "question_type": "string",
+            "text": "string",
+            "created_at": "2025-11-05T17:53:21.002Z"
+          },
+          "answer": {
+            "id": 0,
+            "question_id": 0,
+            "type": "string",
+            "text": "string",
+            "created_at": "2025-11-05T17:53:21.002Z",
+            "updated_at": "2025-11-05T17:53:21.002Z"
+          }
+        }
+        ```
+        
+    - Get all question & answer pair
+        - endpoint: `GET /QA-history`
+        - request
+            - limit : int < 50
+            - cursor : int
+        - response
+        
+        ```json
+        {
+          "items": [
+            {
+              "question": {
+                "id": 0,
+                "question_type": "string",
+                "text": "string",
+                "created_at": "2025-11-05T17:53:58.422Z"
+              },
+              "answer": {
+                "id": 0,
+                "question_id": 0,
+                "type": "string",
+                "text": "string",
+                "created_at": "2025-11-05T17:53:58.422Z",
+                "updated_at": "2025-11-05T17:53:58.422Z"
+              }
+            }
+          ],
+          "next_cursor": 0
+        }
+        ```
+        
+    - Submit answer
+        - endpoint: `POST /answer`
+        - request
+            - body
+            
+            ```json
+            {
+              "question_id": 0,
+              "text": "string"
+            }
+            ```
+            
+        - response
+        
+        ```json
+        {
+          "id": 0,
+          "question_id": 0,
+          "type": "string",
+          "text": "string",
+          "created_at": "2025-11-05T17:54:20.632Z",
+          "updated_at": "2025-11-05T17:54:20.632Z"
+        }
+        ```
+        
+    - Get value map
+        - endpoint: `GET /value-map`
+        - request
+        - response
+        
+        ```json
+        {
+          "category_scores": [
+            {
+              "additionalProp1": {}
+            }
+          ],
+          "updated_at": "2025-11-05T17:54:50.102Z"
+        }
+        ```
+        
+    - Get top 5 values
+        - endpoint: `GET /top-value-scores`
+        - request
+        - response
+        
+        ```json
+        {
+          "value_scores": [
+            {
+              "additionalProp1": {}
+            }
+          ]
+        }
+        ```
+        
+    - Get personality-insight
+        - endpoint: `GET /personality-insight`
+        - request
+        - response
+        
+        ```json
+        {
+          "comment": "string",
+          "personality_insight": "string",
+          "updated_at": "2025-11-05T17:55:22.269Z"
+        }
+        ```
+
+- Analysis
+    - Get user type
+        - endpoint: `/analysis/user-type`
+        - request
+        - behavior
+            - Analysis does not exist (user has never submitted any answer) → Exception
+            - Analysis exists but not yet computed → `user_type = null`, `description = null`
+        - response
+            ```json
+            {
+              "user_type": "Balanced Explorer",
+              "description": "You tend to make well-balanced decisions across diverse situations and adapt without leaning strongly toward a single tendency.",
+              "updated_at": "2025-10-23T10:06:00Z"
+            }
+            ```
+
+    - Get comprehensive analysis
+        - endpoint: `/analysis/comprehensive-analysis`
+        - request
+            - category: "EXTRAVERSION" | "AGREEABLENESS" | "CONSCIENTIOUSNESS" | "NEUROTICISM" | "OPENNESS"
+        - response
+            ```json
+            {
+              "conscientiousness": "",
+              "neuroticism": "",
+              "extraversion": "",
+              "openness": "",
+              "agreeableness": "",
+              "updated_at": "2025-10-23T10:06:00Z"
+            }
+            ```
+
+    - Get personalized advice (create or return existing — updated once per day)
+        - endpoint: `/analysis/personalized-advice`
+        - request
+        - response
+            ```json
+            {
+              "advice_type": "EQ",
+              "personalized_advice": "It may be helpful to focus on your own needs before over-considering others. Prioritizing self-care leads to healthier and more sustainable relationships.",
+              "updated_at": "2025-10-23T10:06:00Z"
+            }
+            ```
 
 # 3. Testing Plan
 ## 3.1 Unit Testing & Integration Testing
@@ -292,4 +817,3 @@ android/
 * __Given__ that the user is on the dashboard, __When__ the user tap the statistic button on navigator bar, __Then__ the user can see various kinds of statistic about journals like graph showing the ratio and change trend of specific emotion type over some period or summary of events which caused certain emotion type.
 * __Given__ that the user is on the journal screen, __When__ the user select certain period or type specific keywords, __Then__ only journal entries which were created in that period or related to that keywords are shown to the user.
 * __Given__ that the user has answered a sufficient number of self-aware questions, __When__ the application analyzes the answers, __Then__ the user can see a comprehensive analysis result based on psychological frameworks such as the Five-Factor Model of Personality and specific advice or guidance linked to their analysis on the analysis screen.
-* __Given__ the user access the "Profile/Statistics" page, __When__ the page loads, __Then__ the following metrics are accurately displayed: Join Date, Total Number of Entries, Last Written Date, and the current Consecutive Writing Streak (e.g., 15 days).

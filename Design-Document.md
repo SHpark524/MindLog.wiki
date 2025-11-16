@@ -72,26 +72,28 @@
 | Logout | Auth | POST | `/auth/logout` |
 | Verify Access Token | Auth | POST | `/auth/verify` |
 | Refresh Token | Auth | POST | `/auth/refresh` |
-| Get my user information  | User | GET | `/user/me`|
-| Update user name | User | PATCH | `/user/username`|
-| Update password | User | PATCH | `/user/password`|
-| Upload journal | Journal | POST | `/journal/` |
-| Get list of journals | Journal | GET | `/journal/user/{user_id}` |
-| Get list of journals which satisfy search conditions | Journal | GET | `/journal/search` |
-| Get a specific journal | Journal | GET | `/journal/{journal_id}` |
+| Get my user information | User | GET | `/user/me` |
+| Create Journal | Journal | POST | `/journal` |
+| Get my journals (pagination) | Journal | GET | `/journal/me` |
+| Search journals (date/title) | Journal | GET | `/journal/search` |
+| Search journals by keyword | Journal | GET | `/journal/search-keyword` |
+| Get specific journal | Journal | GET | `/journal/{journal_id}` |
 | Update specific journal | Journal | PATCH | `/journal/{journal_id}` |
-| Upload journal image | Journal | POST | `/journal/{journal_id}/image` |
-| Request AI image generation based on content | Journal | POST | `/journal/{journal_id}/generate-image` |
-| Get today's self aware question | SelfAware | GET | `/selfaware/question` |
-| Sumbit answer responding to question | SelfAware | POST | `/selfaware/answer/{question_id}` |
-| Get question answer pairs history | SelfAware | GET | `/selfaware/{user_id}` |
-| Get value map which is created based on self aware answer history | SelfAware | GET | `/selfaware/valuemap` |
-| Get emotion frequency data | Statistic | GET | `/statistic/emotion-frequency` |
-| Get emotion change trend data | Statistic | GET | `/statistic/emotion-trend` |
-| Get keywords data in journals | Statistic | GET | `/statistic/keywords` |
-| Get top 5 events which caused specific emotion | Analaysis | GET | `/analysis/emotion-causing-events` |
-| Get value scores analyzed from self aware answer | Analaysis | GET | `/analysis/valuescores` |
-| Get AI generated advice based on analysis of user | Analaysis | GET | `/analysis/advice` |
+| Delete specific journal | Journal | DELETE | `/journal/{journal_id}` |
+| Generate presigned upload URL | Journal | POST | `/journal/{journal_id}/image` |
+| Complete image upload | Journal | POST | `/journal/{journal_id}/image/complete` |
+| Request AI image generation | Journal | POST | `/journal/image/generate` |
+| Extract keywords | Journal | POST | `/journal/{journal_id}/analyze` |
+| Get today's question & answer | SelfAware | GET | `/self-aware/question` |
+| Submit answer | SelfAware | POST | `/self-aware/answer` |
+| Get question & answer history | SelfAware | GET | `/self-aware/QA-history` |
+| Get value map | SelfAware | GET | `/self-aware/value-map` |
+| Get top 5 values | SelfAware | GET | `/self-aware/top-value-scores` |
+| Get personality insight | SelfAware | GET | `/self-aware/personality-insight` |
+| Get user type | Analysis | GET | `/analysis/user-type` |
+| Get comprehensive analysis | Analysis | GET | `/analysis/comprehensive-analysis` |
+| Get personalized advice | Analysis | GET | `/analysis/personalized-advice` |
+| Get emotion rate | Statistic | GET | `/statistics/emotion-rate` |
 
 - Auth
     - Signup
@@ -208,6 +210,7 @@
               "error": null
             }
             ```
+
 - Journal
     - Create Journal
         - endpoint: `POST /journal`
@@ -233,8 +236,8 @@
                 "sad": 3,
                 "anxious": 1,
                 "calm": 3,
-                "lethargic": 4,
-              }
+                "lethargic": 4
+            }
             ```
             
         - response
@@ -265,7 +268,7 @@
             ```
             
     - Get Journals of me (Logged in user) (cursor based pagination)
-        - endpoint: `GET/journal/me`
+        - endpoint: `GET /journal/me`
         - authentication needed (Bearer Token)
         - request
             - limit : int
@@ -302,8 +305,8 @@
             }
             ```
             
-    - search journals
-        - endpoint: `GET/journal/search`
+    - Search journals
+        - endpoint: `GET /journal/search`
         - authentication needed (Bearer Token)
         - request
             - start_date : date (YYYY-MM-DD)
@@ -343,8 +346,8 @@
             }
             ```
             
-    - get a journal by id
-        - endpoint: `GET/journal/{journal_id}`
+    - Get a journal by id
+        - endpoint: `GET /journal/{journal_id}`
         - authentication needed (Bearer Token)
         - request
             - journal_id: int
@@ -376,7 +379,7 @@
             ```
             
     - Update journal
-        - endpoint: `PATCH/journal/{journal_id}`
+        - endpoint: `PATCH /journal/{journal_id}`
         - authentication needed (Bearer Token)
         - request
             - journal_id: int
@@ -424,11 +427,13 @@
                 allowed file ContentType
                 
                 ```json
-                ALLOWED_IMAGE_TYPES = {
+                {
+                  "ALLOWED_IMAGE_TYPES": [
                     "image/jpeg",
                     "image/png",
                     "image/gif",
-                    "image/webp",
+                    "image/webp"
+                  ]
                 }
                 ```
                 
@@ -544,81 +549,66 @@
               "next_cursor": 0
             }
             ```
-            
+
 - Selfaware
-    - Search question by id
-        - endpoint: `GET /question/{question_id}`
-        - request
-            - question_id : int
-        - response
-        
-        ```json
-        {
-          "id": 0,
-          "question_type": "string",
-          "text": "string",
-          "created_at": "2025-11-05T17:52:32.444Z"
-        }
-        ```
-        
-    - Create or return question
-        - endpoint: `GET /question`
+    - Get or create today's question & answer
+        - endpoint: `GET /self-aware/question`
         - request
             - date : date (YYYY-MM-DD)
         - response
         
-        ```json
-        {
-          "question": {
-            "id": 0,
-            "question_type": "string",
-            "text": "string",
-            "created_at": "2025-11-05T17:53:21.002Z"
-          },
-          "answer": {
-            "id": 0,
-            "question_id": 0,
-            "type": "string",
-            "text": "string",
-            "created_at": "2025-11-05T17:53:21.002Z",
-            "updated_at": "2025-11-05T17:53:21.002Z"
-          }
-        }
-        ```
-        
-    - Get all question & answer pair
-        - endpoint: `GET /QA-history`
-        - request
-            - limit : int < 50
-            - cursor : int
-        - response
-        
-        ```json
-        {
-          "items": [
+            ```json
             {
               "question": {
                 "id": 0,
                 "question_type": "string",
                 "text": "string",
-                "created_at": "2025-11-05T17:53:58.422Z"
+                "created_at": "2025-11-05T17:53:21.002Z"
               },
               "answer": {
                 "id": 0,
                 "question_id": 0,
                 "type": "string",
                 "text": "string",
-                "created_at": "2025-11-05T17:53:58.422Z",
-                "updated_at": "2025-11-05T17:53:58.422Z"
+                "created_at": "2025-11-05T17:53:21.002Z",
+                "updated_at": "2025-11-05T17:53:21.002Z"
               }
             }
-          ],
-          "next_cursor": 0
-        }
-        ```
+            ```
+        
+    - Get question & answer history
+        - endpoint: `GET /self-aware/QA-history`
+        - request
+            - limit : int < 50
+            - cursor : int
+        - response
+        
+            ```json
+            {
+              "items": [
+                {
+                  "question": {
+                    "id": 0,
+                    "question_type": "string",
+                    "text": "string",
+                    "created_at": "2025-11-05T17:53:58.422Z"
+                  },
+                  "answer": {
+                    "id": 0,
+                    "question_id": 0,
+                    "type": "string",
+                    "text": "string",
+                    "created_at": "2025-11-05T17:53:58.422Z",
+                    "updated_at": "2025-11-05T17:53:58.422Z"
+                  }
+                }
+              ],
+              "next_cursor": 0
+            }
+            ```
         
     - Submit answer
-        - endpoint: `POST /answer`
+        - endpoint: `POST /self-aware/answer`
         - request
             - body
             
@@ -631,60 +621,60 @@
             
         - response
         
-        ```json
-        {
-          "id": 0,
-          "question_id": 0,
-          "type": "string",
-          "text": "string",
-          "created_at": "2025-11-05T17:54:20.632Z",
-          "updated_at": "2025-11-05T17:54:20.632Z"
-        }
-        ```
+            ```json
+            {
+              "id": 0,
+              "question_id": 0,
+              "type": "string",
+              "text": "string",
+              "created_at": "2025-11-05T17:54:20.632Z",
+              "updated_at": "2025-11-05T17:54:20.632Z"
+            }
+            ```
         
     - Get value map
-        - endpoint: `GET /value-map`
+        - endpoint: `GET /self-aware/value-map`
         - request
         - response
         
-        ```json
-        {
-          "category_scores": [
+            ```json
             {
-              "additionalProp1": {}
+              "category_scores": [
+                {
+                  "additionalProp1": {}
+                }
+              ],
+              "updated_at": "2025-11-05T17:54:50.102Z"
             }
-          ],
-          "updated_at": "2025-11-05T17:54:50.102Z"
-        }
-        ```
+            ```
         
     - Get top 5 values
-        - endpoint: `GET /top-value-scores`
+        - endpoint: `GET /self-aware/top-value-scores`
         - request
         - response
         
-        ```json
-        {
-          "value_scores": [
+            ```json
             {
-              "additionalProp1": {}
+              "value_scores": [
+                {
+                  "additionalProp1": {}
+                }
+              ]
             }
-          ]
-        }
-        ```
+            ```
         
     - Get personality-insight
-        - endpoint: `GET /personality-insight`
+        - endpoint: `GET /self-aware/personality-insight`
         - request
         - response
         
-        ```json
-        {
-          "comment": "string",
-          "personality_insight": "string",
-          "updated_at": "2025-11-05T17:55:22.269Z"
-        }
-        ```
+            ```json
+            {
+              "comment": "string",
+              "personality_insight": "string",
+              "updated_at": "2025-11-05T17:55:22.269Z"
+            }
+            ```
 
 - Analysis
     - Get user type
@@ -729,6 +719,27 @@
               "updated_at": "2025-10-23T10:06:00Z"
             }
             ```
+
+- Statistics
+    - Get emotion rate
+        - endpoint: `GET /statistics/emotion-rate`
+        - request
+            - start_date: date (YYYY-MM-DD)
+            - end_date: date (YYYY-MM-DD)
+        - response
+            ```json
+            {
+              "emotions": [
+                {
+                  "emotion": "string",
+                  "rate": 0.0
+                }
+              ],
+              "start_date": "2025-10-01",
+              "end_date": "2025-10-31"
+            }
+            ```
+
 
 # 3. Testing Plan
 ## 3.1 Unit Testing & Integration Testing

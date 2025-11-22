@@ -12,19 +12,19 @@
 # 2. System Design
 ## 2.1 System Architecture
 ### 2.1.1 high-level architecture
-![High_Level_Architecture](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/940a231b824f6fe2411d8c4525df94f6004d4233/docs/images/High_Level_Architecture.png?raw=true)
+![High_Level_Architecture](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/c56ebfb586bd1fcbc8b43d6cdbda766cf17d74b8/docs/images/High_Level_Architecture.png?raw=true)
 
- The Frontend consists of native Android applications developed using Kotlin and leveraging Retrofit for robust API communication. The robust Backend is built with FastAPI for high performance, virtualized using Poetry for dependency management, and utilizes SQLAlchemy to interface with a managed MySQL database on AWS RDS. The entire backend service is containerized with Docker and deployed on AWS EC2 instances. For file management, AWS S3 is used for secure and scalable image uploads. A key feature is the integrated AI system: image generation utilizes Stable Diffusion running on a dedicated NVIDIA GPU server, while various generative tasks are handled via the OpenAI API.  
+ The Frontend consists of native Android applications developed using Kotlin and leveraging Retrofit for robust API communication. The robust Backend is built with FastAPI for high performance, virtualized using Poetry for dependency management, and utilizes SQLAlchemy to interface with a managed MySQL database on AWS RDS. The entire backend service is containerized with Docker and deployed on AWS EC2 instances. For file management, AWS S3 is used for secure and scalable image uploads. A key feature is the AI system: various generative tasks including image generation are handled via the OpenAI API.  
 
 ## 2.2 Class Diagrams and and Data Models
 ### 2.2.1 Frontend Class Diagram
 ![android_class_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/%5BSWPP%5D%20Class%20Diagram-android.png)
 
 ### 2.2.2 Backend Class Diagram
-![backend_class_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/4e46f942af7fd7e6c7795e166da22b30c372dfc3/docs/images/%5BSWPP%5D%20Class%20Diagram-backend.drawio.png?raw=true)
+![backend_class_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/c56ebfb586bd1fcbc8b43d6cdbda766cf17d74b8/docs/images/%5BSWPP%5D%20Class%20Diagram-backend.png?raw=true)
 
 ### 2.2.3 DB Model
-![er_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/4e46f942af7fd7e6c7795e166da22b30c372dfc3/docs/images/mermaid-erdiagram.png?raw=true)
+![er_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/c56ebfb586bd1fcbc8b43d6cdbda766cf17d74b8/docs/images/mermaid-erdiagram.png?raw=true)
 
 ## 2.3 Implementation Details: Frontend
 | **Class** | **Method** | **Parameters** | **return** | **Description** |

@@ -110,7 +110,7 @@ To be specific, we target to users who:
 * Finally, by pushing finish button, user upload today’s journal entry.
 
 
-<img alt="Journal Search" src="https://github.com/user-attachments/assets/26966bfc-dda1-459e-8a70-7f15e3da7a69" height="350"/>
+<img alt="Component 52" src="https://github.com/user-attachments/assets/b744a662-f8c5-4e55-9edc-8e6b19c8048d" height="500" />
 
 ### 7.2.4 Search Journals
 * User can search specific journals by created days, title or keyword in journal content.

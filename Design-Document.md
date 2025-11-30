@@ -8,6 +8,7 @@
 | Rev 1.1 | 2025-10-19 | Updated app logo, android class diagram, implementation details |
 | Rev 1.2 | 2025-11-02 | Update test plan |
 | Rev 1.3 | 2025-11-16 | Updated implementation details, acceptance testing |
+| Rev 1.4 | 2025-11-30 | Updated implementation details, backend testing result |
 
 # 2. System Design
 ## 2.1 System Architecture

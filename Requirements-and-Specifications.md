@@ -92,7 +92,7 @@ To be specific, we target to users who:
 * After the user complete sign up, the user will log in automatically.
 
 
-<img alt="Update" src="https://github.com/user-attachments/assets/952dc412-3be7-48a3-b764-d314e8001911"  height="500"/>
+<img alt="Update" src="https://github.com/user-attachments/assets/952dc412-3be7-48a3-b764-d314e8001911"  height="450"/>
 
 ### 7.2.2 Journals
 * User can see list of journal entries by the order of the recently created.

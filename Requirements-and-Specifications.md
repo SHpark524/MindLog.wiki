@@ -109,8 +109,7 @@ To be specific, we target to users who:
 * If user don’t want to upload photo, the user can also generate image related to content of journal using AI.
 * Finally, by pushing finish button, user upload today’s journal entry.
 
-
-<img alt="Component 52" src="https://github.com/user-attachments/assets/b744a662-f8c5-4e55-9edc-8e6b19c8048d" height="500" />
+<img alt="Component 52-3" src="https://github.com/user-attachments/assets/81d95b87-421d-41a3-b961-9f2d2c44fb21" height="500" />
 
 ### 7.2.4 Search Journals
 * User can search specific journals by created days, title or keyword in journal content.

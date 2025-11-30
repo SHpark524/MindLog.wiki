@@ -79,7 +79,7 @@ To be specific, we target to users who:
 
 # 7. User Interface Requirements
 ## 7.1 Workflow
-<img style="width: auto%; height: 35%;" alt="workflows_resized" src="https://github.com/user-attachments/assets/7dd08e48-7c74-4e05-8e37-cb10fa9131e8" />
+<img width="1200" alt="workflow-2" src="https://github.com/user-attachments/assets/d31a86ec-ec81-4288-93e6-73aad00cc9d1" />
 
 
 ## 7.2 Views

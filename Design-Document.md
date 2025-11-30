@@ -77,6 +77,8 @@
 | Verify Access Token | Auth | POST | `/auth/verify` |
 | Refresh Token | Auth | POST | `/auth/refresh` |
 | Get my user information | User | GET | `/user/me` |
+| Update profile of user | User | PATCH | `/user/me` |
+| Update password of user | User | PATCH | `/user/update-password` |
 | Create Journal | Journal | POST | `/journal` |
 | Get my journals (pagination) | Journal | GET | `/journal/me` |
 | Search journals (date/title) | Journal | GET | `/journal/search` |
@@ -213,6 +215,44 @@
               },
               "error": null
             }
+            ```
+
+    - Update profile of user
+        - endpoint: `PATCH /user/me`
+        - authentication needed (Bearer Token)
+        - request
+
+                ```json
+                {
+                  "username": "string",
+                  "gender": "string",
+                  "birthdate": "string",
+                  "appearance": "string"
+                }
+                ```
+                
+        - response
+            
+            ```json
+            "Update Success"
+            ```
+
+    - Update password of user
+        - endpoint: `PATCH /user/update-password`
+        - authentication needed (Bearer Token)
+        - request
+
+                ```json
+                {
+                  "current_password": "string",
+                  "new_password": "string"
+                }
+                ```
+                
+        - response
+            
+            ```json
+            "Update Success"
             ```
 
 - Journal
@@ -830,7 +870,9 @@ android/
 
 ### 3.1.4 Test Results
 __Backend__
+Unit/Integration test
 
+<img width="558" height="1294" alt="image" src="https://github.com/user-attachments/assets/61170304-daac-4bff-9c06-fc3fe19a77d8" />
 
 __Android__
 Unit test

@@ -822,6 +822,19 @@ android/
  └──app/src/androidTest/java/...    # Instrumentation / UI Tests
 ```
 
+### 3.1.4 Test Results
+__Backend__
+
+
+__Android__
+Unit test
+
+<img width="800" alt="Unit test results" src="https://github.com/user-attachments/assets/659ed8f4-d22c-4eba-ada6-d8e809c614ac" />
+
+UI/Integration test
+
+<img width="800" alt="Integration Test Result" src="https://github.com/user-attachments/assets/6f2ddfa1-d0b1-4e87-8bfb-941f95039213" />
+
 ## 3.2 Acceptance Testing
 * __Given__ that the user is on the sign up screen, __When__ the user enter a valid username, login id and a password and submit the form, __Then__ the user should be signed up, logged in, and directed to the app's home screen.
 * __Given__ that the user is on the "Create New Journal" screen, __When__ the user select at least one emotion, write text for the daily event, and complete the gratitude field (optional), __Then__ the entry is saved successfully with all three data points associated with today's date.

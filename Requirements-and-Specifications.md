@@ -78,11 +78,11 @@ To be specific, we target to users who:
 
 # 7. User Interface Requirements
 ## 7.1 Workflow
-<img width="4368" height="4368" alt="workflows_resized" src="https://github.com/user-attachments/assets/7dd08e48-7c74-4e05-8e37-cb10fa9131e8" />
+<img style="width: auto%; height: 35%;" alt="workflows_resized" src="https://github.com/user-attachments/assets/7dd08e48-7c74-4e05-8e37-cb10fa9131e8" />
 
 
 ## 7.2 Views
-<img src="https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/main/docs/images/views/LoginSignup.png" height="500"><br>
+<img style="height: 600px; width: auto; object-fit: contain;" alt="Log in" src="https://github.com/user-attachments/assets/20bec7d2-6a1c-4ba1-850e-b77129d20c30" />
 ### 7.2.1 Login / Signup 
 * User can log in with login id and password
 * If the user previously log in within certain period, automatically log in and skip this screen.
@@ -90,12 +90,13 @@ To be specific, we target to users who:
 * After the user complete sign up, the user will log in automatically.
 
 
-<img width="1080" height="2424" alt="Journal List" src="https://github.com/user-attachments/assets/e926fc75-b047-49e0-9ef3-c35d86d3f11c" />
+<img style="height: 600px; width: auto; object-fit: contain;" alt="Journal List" src="https://github.com/user-attachments/assets/e926fc75-b047-49e0-9ef3-c35d86d3f11c" />
 ### 7.2.2 Journals
 * User can see list of journal entries by the order of the recently created.
 * If user want details of each journal entry, just click journal entry and application show detail page.
 
-<img width="4617" height="2425" alt="Journal Write" src="https://github.com/user-attachments/assets/788fa0de-8538-4b71-900b-7f8be6d7082a" />
+
+<img style="width: auto%; height: 50%;" alt="Journal Write" src="https://github.com/user-attachments/assets/788fa0de-8538-4b71-900b-7f8be6d7082a" />
 ### 7.2.3 Write Journal
 * User can start writing today’s journal by pushing center plus(+) button in bottom navigator bar and to go emotion select screen.
 * First, user can select emotion level of each emotion type and then push next button to go journal writing screen.
@@ -103,13 +104,15 @@ To be specific, we target to users who:
 * If user don’t want to upload photo, the user can also generate image related to content of journal using AI.
 * Finally, by pushing finish button, user upload today’s journal entry.
 
-<img width="6975" height="2424" alt="Journal Search" src="https://github.com/user-attachments/assets/fcd16161-2d11-470d-8907-cf582c05d45d" />
+
+<img style="height: 600px; width: auto; object-fit: contain;" alt="Journal Search" src="https://github.com/user-attachments/assets/fcd16161-2d11-470d-8907-cf582c05d45d" />
 ### 7.2.4 Search Journals
 * User can search specific journals by created days or keywords in journal content.
 * If user click calendar icon and select certain period, the user only see journals which were wrote within that period.
 * If user type some keywords in the search bar, the user only see journals which contain at least one of the searching keywords. 
 
-<img width="4617" height="2424" alt="Self Aware throught Daily Question" src="https://github.com/user-attachments/assets/31bdf451-3878-49d8-9628-cd4b7bc08df9" />
+
+<img style="height: 600px; width: auto; object-fit: contain;" alt="Self Aware throught Daily Question" src="https://github.com/user-attachments/assets/31bdf451-3878-49d8-9628-cd4b7bc08df9" />
 ### 7.2.5 Self Aware
 * In self aware screen, user can see everyday self aware question.
 * User type answer to the question and submit answer by pushing complete answer button.
@@ -117,14 +120,16 @@ To be specific, we target to users who:
 * User also see analysis about itself and core value keywords based on answers.
 * If user push show answer history button, the user can see its answers in past.
 
-<img width="2259" height="2424" alt="Journal Statistics" src="https://github.com/user-attachments/assets/5629448a-2fd7-444c-9ded-b0f431f0bbc1" />
+
+<img style="height: 600px; width: auto; object-fit: contain;" alt="Journal Statistics" src="https://github.com/user-attachments/assets/5629448a-2fd7-444c-9ded-b0f431f0bbc1" />
 ### 7.2.6 Journal Statistics
 * See various kinds of statistics about user's journal history.
 * Percentage, change trend of each emotion type in certain period (with one week or one month)
 * Top 5 events' summary which cause certain emotion type.
 * Keywords in the journals are visualized as word cloud. 
 
-<img width="2259" height="2424" alt="Analysis for myself" src="https://github.com/user-attachments/assets/89f28cdc-c238-4d20-819e-fa739e9f7261" />
+
+<img style="height: 600px; width: auto; object-fit: contain;" alt="Analysis for myself" src="https://github.com/user-attachments/assets/89f28cdc-c238-4d20-819e-fa739e9f7261" />
 ### 7.2.7 Analysis
 * See various kinds of analysis about user's journal history and answer history to self aware question.
 * User type according to NEO-PI scores calculated from self-aware answers.
@@ -132,7 +137,7 @@ To be specific, we target to users who:
 * Personal advices based on various psychological theories.
 
 
-<img width="4681" height="2424" alt="Setting" src="https://github.com/user-attachments/assets/4fc26f82-11ad-49fc-a2cd-dbe50232eb1f" />
+<img style="height: 600px; width: auto; object-fit: contain;" alt="Setting" src="https://github.com/user-attachments/assets/4fc26f82-11ad-49fc-a2cd-dbe50232eb1f" />
 ### 7.2.8 Setting
 * Show user name, login id, profile image.
 * Can change login id or password.

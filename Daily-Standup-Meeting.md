@@ -86,3 +86,25 @@ __비고 :__
 |2025-11-14|fix/backend/user-and-journal pr 생성|journal integration test 작성중|진행 사항 없음|Analysis application logic 수정 및 Unit Test 구현|진행 사항 없음|
 |2025-11-15|user table field 수정 (age -> birthdate)|search by keyword 구현 완료|analysis, selfaware unit test 작업중 (repo완, service작성중)|Analysis 기능 UI 구상 및 UI, Integration test 구현|진행 사항 없음|
 |2025-11-16||||||
+
+# Iteration 5
+__기간 :__
+2025-11-17 ~ 2025-11-30 (22:00)
+
+__비고 :__ 
+2025-11-17, 2025-11-24 주간 회의 대체
+
+||신지원|박선홍|이태현|김우성|최정주|
+|-----|----|----|----|----|----|
+|2025-11-18| test/backend/user and statistics pr 생성|settings - 아이디/비번 변경 application logic 구현|selfaware service test 및 버그 수정 (QuestionService, ValuemapService)|Analysis 화면 UI 및 Test 수정|진행 사항 없음|
+|2025-11-19|진행 사항 없음|search by keyword unit test 완료, journal feature integration test 작성중|selfaware, analysis test 구현 완료 및 버그 수정| Auth 기능 수정 완료 및 Integration test 작성 완료|진행 사항 없음|
+|2025-11-20|진행 사항 없음|journal feature integration test 완료, pr 생성| selfaware branch merge to main, fix/backend/selfaware-and-analysis branch 생성 및 code 리팩토링|Android branch 통합 및 layout 일부 수정|진행 사항 없음|
+|2025-11-21|api 문서 업데이트, design document image 작업|진행 사항 없음|ec2 설정 변경, 최신 버전 deploy, design document 업데이트|튜토리얼 이미지 생성|진행 사항 없음|
+|2025-11-22| journal feature design pattern 조사|settings 유저 정보 변경 구현|selfaware design pattern 적용|튜토리얼 기능 구현|진행 사항 없음|
+|2025-11-23|진행 사항 없음|settings unit/integration test 완료|analysis test case 추가|안드로이드 기능 통합 후 merge|진행 사항 없음|
+|2025-11-25|journal design pattern 적용중|settings ui 및 버그 수정|selfaware, analysis unit test refactoring, swagger test, analysis 버그 수정|데이터 없을 경우 보여지는 애니메이션 및 메세지 구현, 수정된 auth기능 백엔드와 연동 완료, setting 기능에 튜토리얼 다시보기 및 로그아웃 구현|진행 사항 없음|
+|2025-11-26| journal design pattern 적용 완료|UAT branch settings test 오류 수정|selfaware unit test coverage 추가, selfaware integration test 작업 중, user test 진행중|Journal write 버튼 무응답 수정, Journal 저장 indicator 구현, UAT sheet 수정|진행 사항 없음|
+|2025-11-27|uat 작성, 비밀번호 업데이트 api 추가|journal 날짜 필드 추가, settings 비밀번호 변경 로직 추가, 사소한 ui 수정| uat 문서 작성|Journal Image 사이즈 조절 구현, Statistic 감정 선택 방법 변경 및 그래프 표시 수정. 튜토리얼 페이지 수정|진행 사항 없음|
+|2025-11-28|진행 사항 없음| journal image, tag async 기능 수정 중|UAT feedback 기반 문서 수정 (page 1), Analysis prompting 수정 및 merge, Selfaware QA history 버그 해결|튜토리얼 전체적 수정, 기타 여러가지 개선|진행 사항 없음|
+|2025-11-29|uat document 수정|기간 검색 캘린더 디자인 수정|UAT feedback 기반 문서 수정 (page 2), Selfaware QA history 버그 검증 후 재수정 완료 후 merge, selfaware integration test 작성 후 merge|회원가입 페이지 physical keyword 이슈 해결, Workflow 및 Android Class diagram 업데이트|진행 사항 없음|
+|2025-11-30||||||

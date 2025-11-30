@@ -797,23 +797,25 @@ backend/
  │   ├── core/              # Core business logic
  │   ├── database/          # DB access layer
  │   └── features/          # Backend logic for each feature (FastAPI)
- │       ├── auth
- │       ├── journal
- │       ├── selfaware
- │       ├── statistic
- │       └── analysis
+ │       ├── auth/
+ │       ├── journal/
+ │       ├── selfaware/
+ │       ├── statistic/
+ │       └── analysis/
  │
  └── tests/
      ├── unit/
-     │   ├── test_services.py
-     │   ├── test_models.py
-     │   └── test_repositories.py
+     │   ├── user/
+     │   ├── auth/
+     │   ├── journal/
+     │   ├── selfaware/
+     │   ├── statistics/
+     │   └── analysis/
      └── integration/
-         ├── test_auth_endpoints.py
-         ├── test_journal_endpoints.py
-         ├── test_selfaware_endpoints.py
-         ├── test_statistic_endpoints.py
-         └── test_analysis_endpoints.py
+         ├── test_journal_integration.py
+         ├── test_selfaware_integration.py
+         ├── test_statistic_integration.py
+         └── test_analysis_integration.py
 
 ```
 

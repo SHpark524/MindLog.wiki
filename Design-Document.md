@@ -29,38 +29,42 @@
 ## 2.3 Implementation Details: Frontend
 | **Class** | **Method** | **Parameters** | **return** | **Description** |
 | --- | --- | --- | --- | --- |
-| MainActivity | checkAutoLogin() | | | Automatically log in if there is token history and that history is valid |
-| LoginActivity | login() | loginId: String, password: String | | Log in with login id and password |
-| SignupActivity | signup() | username: String, loginId: String, password: String |  | Sign up new account with user name, login id, and password |
-| HomeActivity |  |  |  |  |
-| JournalFragment | loadJournals() |  |  | Load recent journals when initialize view |
-| JournalFragment | loadMoreJournals() | cursorId: int |  | Load more after last journals when you scroll down and reach end of the loaded journals |
-| JournalFragment | showDetail() | journalId: int |  | Show detail content of specific journal entry by popping up Journal Detail view(JournalDetailFragment) |
-| JournalFragment | deleteJournal() | journalId: int |  | Delete specific journal |
-| JournalFragment | refresh() | |  | Refresh and reload journals when you create, update, or delete some journals |
-| JournalFragment | search() | keywords: String, from: String, to: String |  | Search specific journals which satisfy search conditions |
-| JournalDetailFragment | editJournal() | journalId: int |  | Show view same as WriteJournalFragment, but filled with original journal contents |
-| JournalDetailFragment | deleteJournal() | journalId: int |  | Delete specific journal |
-| JournalKeywordSearchFragment | loadJournals() | keyword: String |  | Load journals that match the given keyword and show them in the search result list |
-| JournalKeywordSearchFragment | loadMoreJournals() |  |  | Load additional journals for the same keyword when user scrolls near the end of the list |
-| JournalKeywordSearchFragment | showDetail() | journalId: int |  | Open JournalDetailActivity to show detail content of the selected journal from search results |
-| SelfAwareFragment | loadQuestion() |  |  | Load and show one question which is helpful for self awaring |
-| SelfAwareFragment | submitAnswer() |  |  | Submit answer to self aware question |
-| SelfAwareFragment | showValueMap() |  |  | show value map created based by answer history |
-| QAHistoryFragment | loadHistory() |  |  | Load recent question and answer pairs when initialize view |
-| QAHistoryFragment | loadMoreHistory() |  |  | Load more after last journals when you scroll down and reach end of the loaded journals |
-| WriteJournalFragment | uploadJournal() | title: String, content: String, gratitude: String?, emotions: Map<String, Int>, image_url: String |  | finish to write journal and upload to the server |
-| WriteJournalFragment | generateImage() | content: String |  | Send request to generate image based on content of journal |
-| StatisticFragment | showEmotionFrequency() | period_type: String |  | Load and show statistic about frequency of each emotion type during specific period (e.g. a week or a month) in bar graph or pie graph format |
-| StatisticFragment | showEmotionTrend() | emotion: String, period_type: String |  | Load and show statistic about trend of specific emotion type during specific period (e.g. a week or a month) in line graph format |
-| StatisticFragment | showWordCloud() | period_type: String |  | Load and show frequencies of keywords in journals during specific period (e.g. a week or a month) in word cloud format |
-| AnalysisFragment | showEmotionCauseEvent() | emotion: String, period_type: String |  | Load and show top 5 events causing specific emotion |
-| AnalysisFragment | showValueScore() |  |  | Load and show user's value score of each category |
-| AnalysisFragment | showAdvice() |  |  | Show AI generated comment for user's self aware and improvement |
-| SettingsFragment | logout() |  |  | Log out from current account |
-| SettingsFragment | removeAccount() | | | Remove current account and all information |
-| SettingsFragment | updateUsername() | | | Update account's user name |
-| SettingsFragment | updatePassword() | | | Update account's password for security |
+| SignupViewModel | signup() | loginId: String, password: String, username: String, gender: String, birthDate: LocalDate |  | Executes the signup and updates the signup result and error message. |
+| LoginViewModel | login() | loginId: String, password: String |  | Executes the login and updates the login result and error message. |
+| JournalViewModel | startObservingSearchQuery() |  |  | Observes the debounced search query and triggers journal loading. |
+| JournalViewModel | loadJournals() |  |  | Loads the first page of journals or search results. |
+| JournalViewModel | loadMoreJournals() |  |  | Loads the next page of journals or search results and appends them to the journal list. |
+| JournalViewModel | clearSearchAndReload() |  |  | Clears all search conditions and reloads the journal list. |
+| JournalViewModel | updateOrRemoveJournalEntry() | updatedId: Int?, deletedId: Int? |  | Updates a single journal item or removes it from the list by ID. |
+| JournalViewModel | setDateRange() | start: String?, end: String? |  | Sets the date range used for journal filtering. |
+| JournalViewModel | clearSearchConditions() |  |  | Clears search query and date range without loading data. |
+| JournalWriteViewModel | updateEmotionScore() | emotionName: String, score: Int |  | Updates and persists the score of the selected emotion. |
+| JournalWriteViewModel | setGalleryImageUri() | uri: Uri? |  | Sets a gallery image and clears any AI-generated image. |
+| JournalWriteViewModel | generateImage() | style: String |  | Generates an AI image from the current text and updates the bitmap state. |
+| JournalWriteViewModel | clearSelectedImage() |  |  | Clears all selected and generated images. |
+| JournalWriteViewModel | saveJournal() |  |  | Creates a journal entry, uploads an image if present, and emits the save result. |
+| JournalEditViewModel | loadJournalDetails() | id: Int, forceRefresh: Boolean = false |  | Loads journal details and updates all editing fields. |
+| JournalEditViewModel | setGalleryImageUri() | uri: Uri? |  | Sets a new gallery image and clears other image sources. |
+| JournalEditViewModel | generateImage() | style: String |  | Generates an AI image and replaces existing image sources. |
+| JournalEditViewModel | clearSelectedImage() |  |  | Clears all image states and emits a no-image event. |
+| JournalEditViewModel | updateJournal() |  |  | Updates modified journal content and uploads a new image if needed. |
+| JournalEditViewModel | deleteJournal() |  |  | Deletes the current journal. |
+| JournalKeywordSearchViewModel | loadJournals() | keyword: String |  | Loads the first page of journals for the given keyword. |
+| JournalKeywordSearchViewModel | loadMoreJournals() |  |  | Loads the next page of journals for the current keyword and appends them to the journal list. |
+| SelfAwareViewModel | load() |  |  | Loads today's question, value map, and top value scores, and starts polling if the question is not yet available. |
+| SelfAwareViewModel | updateAnswerText() | text: String |  | Updates the current answer text. |
+| SelfAwareViewModel | submit() |  |  | Validates and submits today's answer. |
+| SelfAwareHistoryViewModel | loadNext() |  |  | Loads the next page of Q&A history and appends it to the existing items. |
+| SelfAwareHistoryViewModel | refresh() |  |  | Reloads the first page of Q&A history and replaces the current items. |
+| StatisticsViewModel | load() |  |  | Loads emotion ratios and journal statistics for the selected date range and updates UI data. |
+| StatisticsViewModel | setEmotion() | emotion: Emotion |  | Sets the selected emotion filter and updates trends, events. |
+| StatisticsViewModel | clearEmotionFilter() |  |  | Clears the emotion filter and recomputes trends, events for all emotions. |
+| StatisticsViewModel | setDateRange() | start: LocalDate, end: LocalDate |  | Updates the date range used for statistics queries. |
+| AnalysisViewModel | load() |  |  | Loads user type, comprehensive analysis, and personalized advice in parallel. |
+| SettingsViewModel | loadUserInfo() |  |  | Loads the current user profile information and updates the user info state. |
+| SettingsViewModel | updateProfile() | username: String, gender: String?, birthdate: String?, appearance: String? |  | Updates the user profile information. |
+| SettingsViewModel | updatePassword() | currentPassword: String, newPassword: String |  | Updates the user password. |
+| SettingsViewModel | logout() |  |  | Logs out the user. |
 
 
 ## 2.4 Implementation Details: Backend

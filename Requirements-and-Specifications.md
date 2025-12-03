@@ -6,6 +6,7 @@
 | Rev 1.2 | 2025-11-02 | Update functional and non-functional requirements |
 | Rev 1.3 | 2025-11-16 | Update user interface requirements |
 | Rev 1.4 | 2025-11-30 | Update user interface requirements (latest version, UAT version)|
+| Rev 1.5 | 2025-12-04 | Update Competitive Landscape |
 
 # 2. Project Abstract
 __MindLog__ is a mobile diary application designed to help individuals not only record their daily lives but also gain deeper insights into their emotional well-being through AI-driven analysis.
@@ -28,11 +29,12 @@ To be specific, we target to users who:
 # 4. Competitive Landscape
 |Feature|Reflectly|Daylio|MindLog|
 |------------|:---:|:---:|:---:|
-|Basic Diary & Mood Record|O|O|O|
-|Emotion / Keyword Extraction|X|X|O|
-|Emotion Cause Analysis|X|X|O|
-|Personalized Recommendations|X|X|O|
-|AI-generated Images matching mood|X|X|O|
+|Basic Diary & Emotion Record|O|O|O|
+|Keyword Extraction & Search|X|X|O|
+|Emotion Statistics & Cause Summary|△|△|O|
+|AI-generated Journal Images|X|X|O|
+|Self-Aware Questions & Value Map|△|X|O|
+|Psychological Analysis & Personal Recommendation|X|X|O|
 
 
 # 5. Functional Requirements

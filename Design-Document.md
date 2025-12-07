@@ -946,11 +946,14 @@ __Android__
 
 Unit test
 
-<img width="800" alt="520447449-659ed8f4-d22c-4eba-ada6-d8e809c614ac" src="https://github.com/user-attachments/assets/540baf5c-9c66-42a7-aa6f-ea332452739a" />
+<img width="800" alt="Unit Test Results" src="https://github.com/user-attachments/assets/d9cb80ac-8353-4fce-a9c4-6fae593d3d78" />
 
 UI/Integration test
 
-<img width="800" alt="Component 91" src="https://github.com/user-attachments/assets/22b3168b-297a-46c8-9af1-112c1121dfc0" />
+<img width="800" alt="UI/Integration Test Results" src="https://github.com/user-attachments/assets/0ac54214-a7af-4fdd-acde-8b48c7a7def0" />
+
+Run UI tests on **Pixel 6 device**.
+
 
 ## 3.2 Acceptance Testing
 

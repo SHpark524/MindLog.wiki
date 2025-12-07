@@ -9,6 +9,7 @@
 | Rev 1.2 | 2025-11-02 | Update test plan |
 | Rev 1.3 | 2025-11-16 | Updated implementation details, acceptance testing |
 | Rev 1.4 | 2025-11-30 | Updated implementation details, backend testing result |
+| Rev 1.5 | 2025-12-07 | Updated overall contents | 
 
 # 2. System Design
 ## 2.1 System Architecture
@@ -19,7 +20,7 @@
 
 ## 2.2 Class Diagrams and and Data Models
 ### 2.2.1 Frontend Class Diagram
-<img width="1200" alt="Untitled" src="https://github.com/user-attachments/assets/75216986-2e00-4df1-b0ce-a697dc5c0af7" />
+<img width="1200" alt="Untitled" src="https://github.com/user-attachments/assets/4cdf4ca0-5a7f-4bcc-9274-2e6284465c17" />
 
 
 ### 2.2.2 Backend Class Diagram
@@ -820,11 +821,11 @@ __Backend__
 |Pydantic Models|Unit Testing|100%|Schema definition accuracy, data integrity checks.|
 
 __Frontend__
-|MVVM Component|Test Type Focus|Target Coverage|Key Focus Areas|
-|---|---|---|---|
-|Model (Repository/Data)|Local Unit Testing|90%+|Data fetching, caching logic, data mapping/transformation, and error propagation.|
-|ViewModel (VM)|Local Unit Testing|90%+|Crucial Business Logic, State management (LiveData/StateFlow), processing data from the Repository, command handling.|
-|View (Activity/Fragment)|Instrumentation/UI Testing (Espresso)|70%+|User interaction flows, navigation, verifying UI elements correctly display ViewModel state changes, and handling Android lifecycle/framework calls.|
+| Test Type | Main Targets | Target Coverage | Key Focus Areas |
+|-----------|--------------|------------------|------------------|
+| **Unit Test** | ViewModel, UseCase, Repository, Mapper | **90%+** | Validation of business logic, state management (LiveData/StateFlow), data transformation (Mapper), repository logic, error handling, and correctness of UseCase-level logic |
+| **UI Test** | Fragment, Activity, UI Components | **70%+** | User interaction flows, navigation between screens, verification of UI updates based on ViewModel state changes, input/click event handling, and Android lifecycle behavior |
+| **Integration Test** | ViewModel–UseCase–Repository–DataSource Pipeline | **60%+** | End-to-end validation of internal application logic, real data flow testing, interaction between network, database, and business logic, and verification of dependency injection (DI) configuration |
 
 The MVVM pattern naturally isolates testable logic, allowing for distinct targets for each layer.
 
@@ -877,17 +878,49 @@ Unit/Integration test
 <img width="558" height="1294" alt="image" src="https://github.com/user-attachments/assets/61170304-daac-4bff-9c06-fc3fe19a77d8" />
 
 __Android__
+
 Unit test
 
-<img width="800" alt="Unit test results" src="https://github.com/user-attachments/assets/659ed8f4-d22c-4eba-ada6-d8e809c614ac" />
+<img width="800" alt="520447449-659ed8f4-d22c-4eba-ada6-d8e809c614ac" src="https://github.com/user-attachments/assets/540baf5c-9c66-42a7-aa6f-ea332452739a" />
 
 UI/Integration test
 
-<img width="800" alt="Integration Test Result" src="https://github.com/user-attachments/assets/6f2ddfa1-d0b1-4e87-8bfb-941f95039213" />
+<img width="800" alt="Component 91" src="https://github.com/user-attachments/assets/22b3168b-297a-46c8-9af1-112c1121dfc0" />
 
 ## 3.2 Acceptance Testing
-* __Given__ that the user is on the sign up screen, __When__ the user enter a valid username, login id and a password and submit the form, __Then__ the user should be signed up, logged in, and directed to the app's home screen.
-* __Given__ that the user is on the "Create New Journal" screen, __When__ the user select at least one emotion, write text for the daily event, and complete the gratitude field (optional), __Then__ the entry is saved successfully with all three data points associated with today's date.
-* __Given__ that the user is on the dashboard, __When__ the user tap the statistic button on navigator bar, __Then__ the user can see various kinds of statistic about journals like graph showing the ratio and change trend of specific emotion type over some period or summary of events which caused certain emotion type.
-* __Given__ that the user is on the journal screen, __When__ the user select certain period or type specific keywords, __Then__ only journal entries which were created in that period or related to that keywords are shown to the user.
-* __Given__ that the user has answered a sufficient number of self-aware questions, __When__ the application analyzes the answers, __Then__ the user can see a comprehensive analysis result based on psychological frameworks such as the Five-Factor Model of Personality and specific advice or guidance linked to their analysis on the analysis screen.
+
+- **Given** that the user is on the sign up screen,  
+  **When** the user enters a valid username, login ID, password, gender, and birth date and submits the form,  
+  **Then** the user should be successfully signed up, logged in automatically, and redirected to the app’s home screen.
+
+- **Given** that the user is a first-time user who has just signed in and is on the tutorial screen,  
+  **When** the user follows the tutorial steps and completes the tutorial,  
+  **Then** the user should understand how the application works and be redirected to the home screen to start using the app.
+
+- **Given** that the user is on the "Create New Journal" screen,  
+  **When** the user selects at least one emotion, writes text for the daily event, and optionally completes the gratitude field,  
+  **Then** the journal entry should be saved successfully with all entered data associated with today's date.
+
+- **Given** that the user is on the "Journal List" screen,  
+  **When** the user scrolls down the list,  
+  **Then** previously written journals should be continuously loaded and displayed to the user.
+
+- **Given** that the user is on the "Create New Journal" screen,  
+  **When** the user chooses to attach an image by either uploading from the device or generating an AI-powered image in various styles (e.g., sketch, watercolor, realistic),  
+  **Then** the selected or generated image should be successfully attached to the journal entry and displayed in the journal preview before saving.
+
+- **Given** that the user is on the "Journal List" screen,  
+  **When** the user selects a specific period or enters a keyword, title, or date for searching,  
+  **Then** only the journal entries created within the selected period or matching the search condition should be displayed.
+
+- **Given** that the user is on the "Journal List" screen,  
+  **When** the user taps the "Journal Statistics" button on the bottom navigation bar,  
+  **Then** the user should be navigated to the statistics screen and see various statistics such as emotion ratio, emotion trend graph, emotion-related events summary, and keyword-based word cloud.
+
+- **Given** that the user is on any screen except for "Self Aware" screen,  
+  **When** the user navigates to the "Self Aware" screen through the bottom navigation bar,  
+  **Then** the user should be able to answer the daily AI-generated self-awareness question and can see value map and key values about their personal characteristics based on the Five-Factor Model.
+
+- **Given** that the user has answered more than 10 self-awareness questions,  
+  **When** the application analyzes the answers,  
+  **Then** the user should be able to see a detailed personality analysis based on Big Five Personality Model(Five Factor Model) by the NEO-PI testing on the analysis screen, along with personalized explanations for each personality factor and daily updated advice for self-improvement.

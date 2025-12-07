@@ -107,4 +107,20 @@ __비고 :__
 |2025-11-27|uat 작성, 비밀번호 업데이트 api 추가|journal 날짜 필드 추가, settings 비밀번호 변경 로직 추가, 사소한 ui 수정| uat 문서 작성|Journal Image 사이즈 조절 구현, Statistic 감정 선택 방법 변경 및 그래프 표시 수정. 튜토리얼 페이지 수정|진행 사항 없음|
 |2025-11-28|진행 사항 없음| journal image, tag async 기능 수정 중|UAT feedback 기반 문서 수정 (page 1), Analysis prompting 수정 및 merge, Selfaware QA history 버그 해결|튜토리얼 전체적 수정, 기타 여러가지 개선|진행 사항 없음|
 |2025-11-29|uat document 수정|기간 검색 캘린더 디자인 수정|UAT feedback 기반 문서 수정 (page 2), Selfaware QA history 버그 검증 후 재수정 완료 후 merge, selfaware integration test 작성 후 merge|회원가입 페이지 physical keyword 이슈 해결, Workflow 및 Android Class diagram 업데이트|진행 사항 없음|
-|2025-11-30||||||
+|2025-11-30|backend test 수정|Android Class Diagram 수정|Github Wiki 수정|Final Poster Basic Layout 제작|진행 사항 없음|
+
+# Final Week
+__기간 :__
+2025-12-01 ~ 2025-12-07 (22:00)
+
+__비고 :__ 
+2025-12-01 주간 회의 대체
+
+||신지원|박선홍|이태현|김우성|최정주|
+|-----|----|----|----|----|----|
+|2025-12-02|backend 버그 수정 및 리팩토링|android 버그 수정 및 리팩토링|backend 버그 수정 및 리팩토링|android 버그 수정 및 리팩토링|진행사항 없음|
+|2025-12-03|Final Poster 제작|Final Poster 제작|Final Poster 제작|Final Poster 제작|진행 사항 없음|
+|2025-12-04|Design Pattern Report 작성|Design Pattern Report 작성|Design Pattern Report 작성|Design Pattern Report 작성|진행 사항 없음|
+|2025-12-05|Final Poster 수정|Final Poster 수정|Final Poster 수정|Final Poster 수정|진행 사항 없음|
+|2025-12-06|Final Poster 수정|Design Pattern Report 수정|Final Poster 수정|Final Poster 수정, Android Statistics 수정 업데이트|진행 사항 없음|
+|2025-12-07|Github Wiki 수정|Github Wiki 수정|Github Wiki 수정|Github Wiki 수정|진행 사항 없음|

@@ -949,7 +949,9 @@ Unit test
 <img width="800" alt="Unit Test Results" src="https://github.com/user-attachments/assets/d9cb80ac-8353-4fce-a9c4-6fae593d3d78" />
 
 UI/Integration test
+
 Run UI tests on **Pixel 6 device**.
+
 <img width="800" alt="UI/Integration Test Results" src="https://github.com/user-attachments/assets/0ac54214-a7af-4fdd-acde-8b48c7a7def0" />
 
 

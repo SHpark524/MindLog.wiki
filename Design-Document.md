@@ -20,7 +20,7 @@
 
 ## 2.2 Class Diagrams and and Data Models
 ### 2.2.1 Frontend Class Diagram
-<img width="1200" alt="Untitled" src="https://github.com/user-attachments/assets/4cdf4ca0-5a7f-4bcc-9274-2e6284465c17" />
+<img width="1200" alt="Android Class Diagram" src="https://github.com/user-attachments/assets/dbfb6235-27cd-4347-b36b-f6b75aab7cb2" />
 
 
 ### 2.2.2 Backend Class Diagram

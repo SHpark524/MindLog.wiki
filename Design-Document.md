@@ -24,7 +24,8 @@
 
 
 ### 2.2.2 Backend Class Diagram
-![backend_class_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/c56ebfb586bd1fcbc8b43d6cdbda766cf17d74b8/docs/images/%5BSWPP%5D%20Class%20Diagram-backend.png?raw=true)
+![backend_class_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/497b233ddc1f5c05544315f3b32c4fc6ba4838e5/docs/images/%5BSWPP%5D%20Class%20Diagram-backend.png?raw=true)
+
 
 ### 2.2.3 DB Model
 ![er_diagram](https://github.com/snuhcs-course/swpp-2025-project-team-14/blob/c56ebfb586bd1fcbc8b43d6cdbda766cf17d74b8/docs/images/mermaid-erdiagram.png?raw=true)

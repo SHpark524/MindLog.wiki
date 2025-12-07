@@ -797,7 +797,7 @@ __Backend__
 |Pytest|Primary test runner for Unit and Integration Tests.|
 |`fastapi.testclient.TestClient`|For sending HTTP requests to FastAPI endpoints (Integration/API Tests).|
 |`pytest-mock`|Mocking external dependencies (Databases, external APIs) in Unit Tests.|
-|`coverage.py`|Measuring and reporting code coverage.|
+|`pytest-cov`|Measuring and reporting code coverage.|
 
 __Frontend__
 |Framework / Tool|Purpose|
@@ -815,10 +815,10 @@ The primary goal is to ensure a high quality of core logic while pragmatically m
 __Backend__
 |Component|Test Type Focus|Target Coverage|Key Focus Areas|
 |---|---|---|---|
-|Service/Business Logic|Unit Testing|90%+|Core business rules, complex decision making, edge cases, and exception handling.|
-|Routers/Endpoints|Integration/API Testing|85%+|HTTP request/response validation, status codes, input validation (Pydantic), and dependency injection.|
-|Data Access Layer (DAL)|Unit Testing|85%+|CRUD operation logic, data mapping, correct function calls to DB libraries (DB calls should be mocked).|
-|Pydantic Models|Unit Testing|100%|Schema definition accuracy, data integrity checks.|
+|Service/Business Logic|Unit Testing|80%+|Core business rules, complex decision making, edge cases, and exception handling.|
+|Routers/Endpoints|Integration/API Testing|80%+|HTTP request/response validation, status codes, input validation (Pydantic), and dependency injection.|
+|Data Access Layer (DAL)|Unit Testing|80%+|CRUD operation logic, data mapping, correct function calls to DB libraries (DB calls should be mocked).|
+|Pydantic Models|Unit Testing|80%+|Schema definition accuracy, data integrity checks.|
 
 __Frontend__
 | Test Type | Main Targets | Target Coverage | Key Focus Areas |
@@ -875,7 +875,71 @@ android/
 __Backend__
 Unit/Integration test
 
-<img width="558" height="1294" alt="image" src="https://github.com/user-attachments/assets/61170304-daac-4bff-9c06-fc3fe19a77d8" />
+```
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.11.14-final-0 _______________
+
+Name                                                              Stmts   Miss  Cover   
+--------------------------------------------------------------------------------------
+app/common/authorization.py                                          15      1    93% 
+app/common/errors.py                                                  7      1    86%
+app/common/schemas.py                                                 9      0   100%
+app/common/utilities.py                                               4      0   100%
+app/core/config.py                                                   31      0   100%
+app/database/__init__.py                                              5      0   100%
+app/database/base.py                                                  3      0   100%
+app/database/session.py                                              16      8    50%
+app/features/analysis/comprehensive_analysis/data/en/prompts.py      13      0   100%
+app/features/analysis/comprehensive_analysis/evaluator.py           192     36    81%
+app/features/analysis/comprehensive_analysis/score.py                21      1    95%
+app/features/analysis/di.py                                           8      0   100%
+app/features/analysis/models.py                                      23      0   100%
+app/features/analysis/prompt.py                                       7      0   100%
+app/features/analysis/repository.py                                  43      5    88%
+app/features/analysis/router.py                                      55     33    40%
+app/features/analysis/schemas/responses.py                           28      3    89%
+app/features/analysis/service.py                                    110     34    69%
+app/features/auth/models.py                                           8      0   100%
+app/features/auth/repository.py                                      17      0   100%
+app/features/auth/router.py                                          37      2    95%
+app/features/auth/schemas/requests.py                                64      8    88%
+app/features/auth/schemas/responses.py                                7      0   100%
+app/features/auth/security.py                                        38      4    89%
+app/features/auth/service.py                                         51      2    96%
+app/features/journal/errors.py                                       19      3    84%
+app/features/journal/facade.py                                       40      3    92%
+app/features/journal/models.py                                       44      0   100%
+app/features/journal/repository.py                                  120     11    91%
+app/features/journal/router.py                                       66      2    97%
+app/features/journal/schemas/requests.py                             69     17    75%
+app/features/journal/schemas/responses.py                            61      2    97%
+app/features/journal/service.py                                     136     53    61%
+app/features/journal/strategies.py                                   51     20    61%
+app/features/selfaware/di.py                                         14      0   100%
+app/features/selfaware/models.py                                     66      1    98%
+app/features/selfaware/prompt.py                                     40      0   100%
+app/features/selfaware/repository.py                                114     18    84%
+app/features/selfaware/router.py                                    108     53    51%
+app/features/selfaware/schemas/requests.py                            4      0   100%
+app/features/selfaware/schemas/responses.py                          57     14    75%
+app/features/selfaware/service.py                                   101      7    93%
+app/features/selfaware/strategy.py                                   72      2    97%
+app/features/statistics/repository.py                                17      0   100%
+app/features/statistics/router.py                                    11      0   100%
+app/features/statistics/schema/responses.py                           8      0   100%
+app/features/statistics/service.py                                   16      0   100%
+app/features/***/errors.py                                           4      0   100%
+app/features/***/models.py                                          24      0   100%
+app/features/***/repository.py                                      29      0   100%
+app/features/***/router.py                                          23      0   100%
+app/features/***/schemas/requests.py                                13      0   100%
+app/features/***/schemas/responses.py                               13      0   100%
+app/features/***/service.py                                         22      0   100%
+app/main.py                                                          17      1    94%
+-----------------------------------------------------------------------------------------------
+TOTAL                                                              2191    345    84%
+================== 135 passed, 1 warning in 650.96s (0:10:50) ==================
+```
 
 __Android__
 
